@@ -17,7 +17,7 @@ let draggedIndex = null, toastTimer, oceanContext, oceanNode, linkEditMode = fal
 let memoHistory = storage.get('kitaran-memo-history', []);
 
 function showToast(message) { const toast = $('#toast'); toast.textContent = message; toast.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => toast.classList.remove('show'), 3200); }
-function setDailyScene() { const scene = scenes[new Date().getDay() % scenes.length]; document.documentElement.style.setProperty('--scene-image', `url("${scene.image}")`); $('#scene-location').textContent = scene.location; }
+function setDailyScene() { const scene = scenes[new Date().getDay() % scenes.length]; const imageUrl = new URL(scene.image, document.baseURI).href; document.documentElement.style.setProperty('--scene-image', `url("${imageUrl}")`); $('#scene-location').textContent = scene.location; }
 function renderImpactChart() { const max = Math.max(...impactHistory.map(item => item.bottles)); $('#bar-chart').innerHTML = impactHistory.map(item => `<div class="bar-column"><div class="bar" style="--bar-height:${Math.round(item.bottles / max * 100)}%" data-value="${item.bottles}本"></div><span class="bar-label">${item.label}</span></div>`).join(''); }
 function updateClock() { const now = new Date(); $('#current-time').textContent = now.toLocaleTimeString('ja-JP', {hour:'2-digit', minute:'2-digit'}); $('#current-date').textContent = now.toLocaleDateString('ja-JP', {year:'numeric', month:'long', day:'numeric', weekday:'short'}); }
 function updateWeather() {
