@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kitaran — your gentle daily space</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="static/style.css" />
+  <link rel="stylesheet" href="static/overrides.css" />
+</head>
+<body>
+  <div class="loading" id="loading"><span class="leaf">❧</span><strong>Kitaran</strong></div>
+  <div class="page-shell">
+    <header class="topbar reference-header">
+      <a class="reference-brand" href="#top" aria-label="Kitaran ホーム">kitaran</a>
+      <p class="reference-tagline">Your Web Our Future</p>
+      <section class="impact-inline impact-hero" aria-label="ペットボトル削減メーター">
+        <button id="impact-history-button" class="impact-history-button" type="button">これまでの削減本数を見る</button>
+        <div class="impact-current">表示例 … <strong id="impact-bottles">23</strong><span>本</span></div>
+        <div class="impact-progress-row"><div class="progress" id="impact-progress" data-tooltip="あと12分" aria-label="ペットボトル1本分まであと12分"><span></span></div></div>
+        <div class="impact-footer"><span>ペットボトル削減メーター</span><i></i><b>1本分まであと<strong id="impact-remaining">46</strong>%</b></div>
+      </section>
+      <button class="icon-button settings-button" id="settings-button" aria-label="設定を開く">⚙︎</button>
+    </header>
+
+    <main id="top">
+      <section class="hero reference-hero">
+        <h1>今日は、どんな一日にする？</h1>
+        <form class="search" id="search-form">
+          <span class="search-icon" aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="検索して、世界をひらく" aria-label="検索" />
+          <select id="engine" aria-label="検索エンジン"><option value="google">Google</option><option value="bing">Bing</option><option value="yahoo">Yahoo</option></select>
+          <button type="submit">検索</button>
+        </form>
+        <div class="info-row"><div class="daily-info"><time id="current-time">--:--</time><span class="line"></span><span id="current-date">読み込み中</span><span class="line"></span><span id="weather">☀︎&nbsp; 29°C　Kuala Lumpur</span></div></div>
+      </section>
+
+      <section class="dashboard">
+        <article class="card todo-card">
+          <div class="card-heading"><div><p class="eyebrow">TODAY</p><h2>ToDo</h2></div><span class="count" id="todo-count">0 / 0</span></div>
+          <ul class="todo-list" id="todo-list"></ul>
+          <form class="add-todo" id="todo-form"><input id="todo-input" aria-label="新しいToDo" placeholder="やることを追加" maxlength="80" /><button aria-label="ToDoを追加">＋</button></form>
+        </article>
+
+        <article class="card memo-card">
+          <div class="card-heading"><div><p class="eyebrow">A LITTLE SPACE</p><h2>メモ</h2></div><div class="memo-actions"><span class="saved" id="memo-status">自動保存</span><button class="text-button" id="memo-history-button">履歴</button></div></div>
+          <input class="memo-title" id="memo-title" type="text" maxlength="60" placeholder="メモのタイトル" aria-label="メモのタイトル" />
+          <textarea id="memo" placeholder="ふと思ったこと、忘れたくないこと。"></textarea>
+          <button class="memo-save-button" id="memo-save-button" type="button">このメモを残す</button>
+          <div class="memo-history" id="memo-history" hidden><p class="history-empty" id="history-empty">まだ保存したメモはありません。</p><ul id="memo-history-list"></ul></div>
+        </article>
+
+        <article class="card calendar-card">
+          <div class="card-heading"><div><p class="eyebrow" id="calendar-month"></p><h2>カレンダー</h2></div><button class="text-button" id="today-button">今日</button></div>
+          <div class="weekdays"><span>月</span><span>火</span><span>水</span><span>木</span><span>金</span><span>土</span><span>日</span></div>
+          <div class="calendar-grid" id="calendar-grid"></div>
+          <p class="calendar-note"><i></i> 今日の予定を、ひとつ大切に。</p>
+        </article>
+
+        <article class="card links-card">
+          <div class="card-heading"><div><p class="eyebrow">YOUR SHORTCUTS</p><h2>お気に入り</h2></div><button class="text-button" id="edit-links">編集</button></div>
+          <div class="link-grid" id="link-grid"></div>
+          <p class="hint">ドラッグで並び替え · 編集で名前やURLを変更</p>
+        </article>
+
+        <article class="card nature-card">
+          <div class="nature-overlay"><p class="eyebrow">TODAY'S MALAYSIA</p><h2>静かな海辺の<br />午後</h2><p id="scene-location">Langkawi, Malaysia</p><button class="sound-button" id="sound-button"><span>◖</span> 海の音 <b>OFF</b></button></div>
+          <label class="volume"><span class="volume-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10H4Z" /></svg></span><input id="volume" type="range" min="0" max="100" value="25" aria-label="音量" /><span class="volume-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10H4Z" /><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12" /></svg></span></label>
+        </article>
+
+        <article class="card feature-card">
+          <div><p class="eyebrow">TODAY'S MALAYSIA</p><h2>今日の企業</h2></div><div class="feature-content"><div class="coffee-mark">☕</div><div><h2>○○ Coffee</h2><p>環境に配慮した紙カップを採用。毎日の一杯から、やさしい循環を育てています。</p></div></div><a href="#" id="company-link">企業の取り組みを見る <span>→</span></a>
+        </article>
+      </section>
+    </main>
+    <footer><span>© Kitaran</span><a href="#">利用規約</a><a href="#">プライバシー</a><a href="#">お問い合わせ</a><a href="#">運営情報</a></footer>
+  </div>
+
+  <aside class="settings" id="settings" aria-label="設定" aria-hidden="true">
+    <div class="settings-head"><div><p class="eyebrow">PREFERENCES</p><h2>設定</h2></div><button class="icon-button" id="close-settings" aria-label="設定を閉じる">×</button></div>
+    <label class="setting-row">ダークモード <input id="dark-mode" type="checkbox" /><span class="switch"></span></label>
+    <label class="setting-row">海の音 <input id="setting-sound" type="checkbox" /><span class="switch"></span></label>
+    <label class="setting-row select-row">言語 <select><option>日本語</option><option>English</option></select></label>
+    <button class="setting-row plain" id="change-background">背景を変更 <span>›</span></button>
+    <button class="danger" id="clear-data">データを初期化</button>
+  </aside>
+  <section class="impact-modal" id="impact-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="impact-modal-title">
+    <div class="impact-modal-card"><button class="modal-close" id="impact-modal-close" aria-label="グラフを閉じる">×</button><p class="eyebrow">YOUR IMPACT</p><h2 id="impact-modal-title">今までの節約量</h2><p class="chart-caption">月ごとのペットボトル節約本数（表示例）</p><div class="bar-chart" id="bar-chart"></div><p class="chart-hint">棒にカーソルを重ねると詳しい本数を表示します。</p></div>
+  </section>
+  <div class="backdrop" id="backdrop"></div><div class="toast" id="toast" role="status"></div>
+  <script src="static/script.js"></script>
+</body>
+</html>
