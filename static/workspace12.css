@@ -1,0 +1,40 @@
+/* New art is confined to the lower feature area. */
+.workspace07 .feature-deck10::before {
+  top: 115px;
+  left: 7%;
+  width: 88%;
+  height: min(420px, 44vw);
+  background: url('cyber-mist12.webp') center / 100% 100% no-repeat;
+  opacity: .88;
+}
+body:not(.dark) .workspace07 .feature-deck10::before { opacity: .7; }
+.workspace07 .terrain07::before,
+.workspace07 .advert-copy07::after { background-image: url('cyber-mist12.webp'); }
+.workspace07 .slide-index10 .glass-object12 {
+  position: absolute;
+  z-index: 1;
+  top: -23%;
+  right: 0;
+  width: min(46%, 300px);
+  height: auto;
+  pointer-events: none;
+  transform: rotate(-5deg);
+  transform-origin: center;
+  transition: transform .45s ease;
+}
+.workspace07 .notes07 .glass-object12 { transform: scaleX(-1) rotate(-8deg); }
+.workspace07 .calendar-column07 .glass-object12 { transform: rotate(8deg); }
+.workspace07 .tasks07:hover .glass-object12 { transform: translateY(-5px) rotate(-8deg); }
+.workspace07 .notes07:hover .glass-object12 { transform: translateY(-5px) scaleX(-1) rotate(-11deg); }
+.workspace07 .calendar-column07:hover .glass-object12 { transform: translateY(-5px) rotate(5deg); }
+
+@media (max-width: 700px) {
+  .workspace07 .feature-deck10::before { top: 130px; left: -22%; width: 145%; height: 265px; }
+  .workspace07 .slide-index10 .glass-object12 { top: -12%; width: min(52%, 195px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .workspace07 .slide-index10 .glass-object12 { transition: none; }
+  .workspace07 .tasks07:hover .glass-object12 { transform: rotate(-5deg); }
+  .workspace07 .notes07:hover .glass-object12 { transform: scaleX(-1) rotate(-8deg); }
+  .workspace07 .calendar-column07:hover .glass-object12 { transform: rotate(8deg); }
+}

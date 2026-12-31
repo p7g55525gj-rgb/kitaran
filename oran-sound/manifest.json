@@ -1,0 +1,95 @@
+{
+  "sample_rate": 24000,
+  "ambient": {
+    "file": "ambience.wav",
+    "loop": true,
+    "synthetic": true
+  },
+  "breath": {
+    "awake": "breath_awake.wav",
+    "sleep": "breath_sleep.wav",
+    "loop": true
+  },
+  "actions": {
+    "idle": {
+      "file": "actions/idle.wav",
+      "duration": 5.499,
+      "original_content_start": 0.0
+    },
+    "clap": {
+      "file": "actions/clap.wav",
+      "duration": 5.999,
+      "original_content_start": 0.5
+    },
+    "surprise": {
+      "file": "actions/surprise.wav",
+      "duration": 5.999,
+      "original_content_start": 0.5
+    },
+    "think": {
+      "file": "actions/think.wav",
+      "duration": 5.999,
+      "original_content_start": 0.5
+    },
+    "wave": {
+      "file": "actions/wave.wav",
+      "duration": 5.999,
+      "original_content_start": 0.5
+    },
+    "seedling": {
+      "file": "actions/seedling.wav",
+      "duration": 8.999,
+      "original_content_start": 0.5
+    },
+    "yawn": {
+      "file": "actions/yawn.wav",
+      "duration": 6.416,
+      "original_content_start": 0.5
+    },
+    "fall_asleep": {
+      "file": "actions/fall_asleep.wav",
+      "duration": 5.999,
+      "original_content_start": 0.5
+    },
+    "sleep": {
+      "file": "actions/sleep.wav",
+      "duration": 5.499,
+      "original_content_start": 0.0
+    },
+    "wake": {
+      "file": "actions/wake.wav",
+      "duration": 5.999,
+      "original_content_start": 0.5
+    },
+    "peek": {
+      "file": "actions/peek.wav",
+      "duration": 10.999,
+      "original_content_start": 0.5
+    },
+    "idle_long": {
+      "file": "actions/idle_long.wav",
+      "duration": 10.999,
+      "original_content_start": 0.5
+    },
+    "look_around": {
+      "file": "actions/look_around.wav",
+      "duration": 15.999,
+      "original_content_start": 0.5
+    },
+    "fidget": {
+      "file": "actions/fidget.wav",
+      "duration": 15.999,
+      "original_content_start": 0.5
+    },
+    "scratch": {
+      "file": "actions/scratch.wav",
+      "duration": 13.715,
+      "original_content_start": 0.5
+    },
+    "touch": {
+      "file": "actions/touch.wav",
+      "duration": 5.999,
+      "original_content_start": 0.5
+    }
+  }
+}

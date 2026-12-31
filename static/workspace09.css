@@ -1,0 +1,153 @@
+/* The new treatment is limited to the workspace below the fixed first view. */
+.workspace07 { --gutter09: clamp(20px,5vw,84px); }
+.workspace07 .launcher07,
+.workspace07 .workspace-grid07 { padding-left: var(--gutter09); padding-right: var(--gutter09); }
+body.dark .workspace07 .launcher07 { background: linear-gradient(112deg,#fbfbf8 0%,#e4e9e8 100%); }
+body:not(.dark) .workspace07 .launcher07 { background: linear-gradient(115deg,#10243a 0%,#1a354a 100%); }
+body.dark .workspace07 .workspace-grid07 { background: linear-gradient(148deg,#08192b 0%,#1c3b50 55%,#0b2031 100%); }
+body:not(.dark) .workspace07 .workspace-grid07 { background: linear-gradient(135deg,#fafbf8 0%,#e4eaeb 100%); }
+
+/* Separation comes from spacing and filled surfaces, not hairline rules. */
+.workspace07 .section-head07 { border: 0; padding-bottom: 0; }
+.workspace07 .section-head07::after { display: none !important; }
+.workspace07 .quick-slot,
+.workspace07 .todo-list li,
+.workspace07 .memo-history li { border: 0; }
+.workspace07 .quick-link::after { display: none; }
+.workspace07 .launcher-header07 .quiet07 { text-decoration: none; }
+.workspace07 .launcher-track07 { padding-bottom: 0; scrollbar-width: none; }
+.workspace07 .launcher-track07::-webkit-scrollbar { display: none; }
+.workspace07 .quick-link:hover { background: rgba(125,142,154,.12); }
+.workspace07 .links-card.editing .quick-actions button,
+.workspace07 .empty-link { border: 0; background: #dce3e5; color: #10243b; }
+body:not(.dark) .workspace07 .links-card.editing .quick-actions button,
+body:not(.dark) .workspace07 .empty-link { background: #2d465b; color: #f9fbf9; }
+.workspace07 .todo-list { margin-top: 24px; }
+.workspace07 .todo-list li { min-height: 75px; padding: 4px 0; }
+.workspace07 .todo-list .remove { width: 100%; max-width: 42px; }
+.workspace07 .task-control07 { border: 0; border-radius: 2px; background: #31495d; }
+body:not(.dark) .workspace07 .task-control07 { background: #c6d4dc; }
+.workspace07 .task-control07:has(input:checked) { border: 0; background: #f1ce46; }
+.workspace07 .task-control07 input:checked + .k-icon { color: #10243b; }
+
+/* Inputs stay visibly interactive without being outlined by fine strokes. */
+.workspace07 .add-todo { min-height: 60px; padding-left: 16px; gap: 8px; background: #213a50; }
+body:not(.dark) .workspace07 .add-todo { background: #dbe4e7; }
+.workspace07 .add-todo input { min-height: 56px; padding: 0; border: 0; background: transparent; }
+.workspace07 .add-todo input:focus { border: 0; outline: 3px solid #d8ad19; outline-offset: 1px; }
+.workspace07 .add-todo button { width: 56px; height: 60px; background: #f0cf4e; color: #10243b; }
+.workspace07 .add-todo button:hover { background: #ffe47d; color: #10243b; }
+
+/* One soft, irregular particle cloud connects the two writing areas. */
+.workspace07 .tasks07::after {
+  top: calc(100% + 3px);
+  right: 0;
+  width: min(55%,440px);
+  height: 100px;
+  background: url('particle-cloud09.svg') center/100% 100% no-repeat;
+  clip-path: none;
+}
+.workspace07 .notes07 {
+  --w-ink: inherit;
+  --w-muted: inherit;
+  --w-line: inherit;
+  --w-accent: inherit;
+  margin-top: clamp(112px,9vw,150px);
+  padding: 0;
+  background: transparent;
+  color: var(--w-ink);
+}
+.workspace07 .notes07::before { display: none; }
+.workspace07 .note-sheet09 {
+  --w-ink: #10243b;
+  --w-muted: #465e6f;
+  --w-accent: #987100;
+  margin-top: 24px;
+  padding: clamp(20px,2.2vw,36px);
+  background: linear-gradient(135deg,#fafbf8 0%,#e4eae9 100%);
+  color: var(--w-ink);
+}
+.workspace07 .notes07 .memo-title {
+  min-height: 64px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--w-ink);
+}
+.workspace07 .notes07 textarea {
+  min-height: 190px;
+  margin-top: 0;
+  padding: 12px 0;
+  border: 0;
+  background: transparent;
+  color: var(--w-ink);
+}
+.workspace07 .notes07 :is(input,textarea):focus { outline: 3px solid #d2a917; outline-offset: 2px; }
+.workspace07 .note-bottom07 { padding-top: 16px; border: 0; }
+.workspace07 .memo-history li { padding: 14px 0; }
+
+/* The scene can cross its field; the small points are decorative, not controls. */
+.workspace07 .calendar-display07 { margin-top: 24px; }
+.workspace07 .terrain-flow07,
+.workspace07 .terrain-particles08 { display: none; }
+.workspace07 .terrain07::before {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  top: -10%;
+  right: -8%;
+  width: 106%;
+  height: 95%;
+  background: url('particle-cloud09.svg') center/100% 100% no-repeat;
+  clip-path: inset(0 0 20% 0);
+  transform: rotate(-9deg);
+  pointer-events: none;
+}
+.workspace07 .calendar-grid button::after { display: none; }
+.workspace07 .calendar-grid button.today::before {
+  content: '';
+  position: absolute;
+  right: 20%;
+  bottom: 7px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #f1ca37;
+}
+body.dark .workspace07 .calendar-grid button.today[aria-pressed='true']::before { background: #a57b00; }
+.workspace07 .calendar-grid button:hover:not([aria-pressed='true']) { background: #d9e3e7; }
+body.dark .workspace07 .calendar-grid button:hover:not([aria-pressed='true']) { background: #284156; }
+
+/* A shared gutter aligns the launcher, task column, memo, advertisement and footer. */
+.workspace07 .advert07 { margin: 0 var(--gutter09); background: transparent; }
+.workspace07 .advert-copy07 { background: linear-gradient(130deg,#f7f9f6 0%,#e2e9e9 100%); }
+body.dark .workspace07 .advert-copy07 { background: linear-gradient(130deg,#10243a 0%,#1a3449 100%); }
+.workspace07 .advert-meta07 { border: 0; }
+.workspace07 .advert-copy07 .ad-label { padding: 6px 10px; border: 0; background: #f0cf4e; color: #10243b; font-weight: 700; }
+.workspace07 .advert-copy07 a { border: 0; font-weight: 700; }
+.workspace07 .advert-copy07::after {
+  width: 220px;
+  height: 75px;
+  background: url('particle-cloud09.svg') center/contain no-repeat;
+}
+.workspace07 + footer { padding-left: clamp(20px,5vw,84px); padding-right: clamp(20px,5vw,84px); border: 0; }
+
+/* The existing link editor remains functional while using filled controls. */
+.link-dialog { border: 0; background: #f4f6f3; color: #10243b; }
+body.dark .link-dialog { background: #10243b; color: #f9fbf9; }
+.link-dialog-header button { border: 0; }
+.link-dialog input { border: 0; background: #e3e9ea; color: #10243b; }
+body.dark .link-dialog input { background: #2a4054; color: #f9fbf9; }
+.link-dialog .link-submit { background: #f0cf4e; color: #10243b; }
+
+@media (max-width: 1500px) {
+  .workspace07 .terrain07 { border: 0; }
+  .workspace07 .terrain07::before { clip-path: none; }
+}
+@media (max-width: 700px) {
+  .workspace07 .tasks07::after { top: calc(100% + 4px); width: 62%; height: 70px; }
+  .workspace07 .notes07 { margin-top: 86px; padding: 0; }
+  .workspace07 .note-sheet09 { margin-top: 20px; padding: 18px; }
+  .workspace07 .calendar-display07 { margin-top: 20px; }
+  .workspace07 .advert-copy07::after { right: 20px; bottom: 12px; width: 150px; height: 55px; }
+}

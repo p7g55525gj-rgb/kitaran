@@ -1,0 +1,57 @@
+/* Return the masthead to the dark first-view treatment, with the workspace gradient. */
+.native-brand,
+.native-active-label, .native-community-label,
+.native-active-value, .native-community-value,
+.native-settings, .native-history { color: #e7efeb; }
+
+@media (max-width: 900px) {
+  .native-stage::before { background: linear-gradient(135deg, #0b1c2e 0%, #1e3b4e 53%, #091827 100%); }
+}
+
+/* Do not enlarge an unknown site's small favicon beyond its native size. */
+.workspace07 .site-favicon07 {
+  --favicon-natural15: 40px;
+  width: min(40px, var(--favicon-natural15));
+  height: min(40px, var(--favicon-natural15));
+  flex-basis: min(40px, var(--favicon-natural15));
+  object-fit: contain;
+}
+.workspace07 .site-favicon07.favicon-on-dark07,
+body.dark .workspace07 .site-favicon07.favicon-on-dark07 { padding: 0; background: transparent; }
+@media (max-width: 700px) {
+  .workspace07 .site-favicon07 {
+    width: min(34px, var(--favicon-natural15));
+    height: min(34px, var(--favicon-natural15));
+    flex-basis: min(34px, var(--favicon-natural15));
+  }
+}
+
+/* The first view stays exactly as designed at rest; only scroll moves the type. */
+.hero-scroll15 { position: relative; }
+.native-stage { --hero-progress15: 0; }
+.hero-scroll15.is-animated15 .native-title {
+  transform: translate3d(calc(var(--hero-progress15) * -50vw), 0, 0);
+}
+.hero-scroll15.is-animated15 .native-english-lines15 {
+  transform: translateX(calc(var(--hero-progress15) * 35vw));
+}
+.hero-scroll15.is-animated15 .native-search {
+  z-index: 3;
+  transform-origin: center;
+  transform: translate3d(0, calc(var(--hero-progress15) * var(--hero-drop15, 0px)), 0)
+    scale(calc(1 + var(--hero-progress15) * .18));
+}
+@media (max-width: 900px) {
+  .hero-scroll15.is-animated15 .native-title { transform: translate3d(calc(var(--hero-progress15) * -100vw), 0, 0); }
+  .hero-scroll15.is-animated15 .native-english-mobile strong { transform: translate3d(calc(var(--hero-progress15) * 100vw), 0, 0); }
+  .hero-scroll15.is-animated15 .native-search {
+    transform: translate3d(0, calc(var(--hero-progress15) * var(--hero-drop15, 0px)), 0)
+      scale(calc(1 + var(--hero-progress15) * .07));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-scroll15.is-animated15 .native-title,
+  .hero-scroll15.is-animated15 .native-english-lines15,
+  .hero-scroll15.is-animated15 .native-english-mobile strong,
+  .hero-scroll15.is-animated15 .native-search { transform: none; }
+}

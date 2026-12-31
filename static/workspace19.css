@@ -1,0 +1,57 @@
+/* Keep the branch's visual baseline and horizontal centre aligned with 01/02. */
+.workspace07 .calendar-column07 .glass-object12 {
+  width: min(27%, 160px);
+  top: calc(-23% + min(27.14cqw, 177px) - min(35.424cqw, 209.92px));
+  right: calc(min(23cqw, 150px) - min(13.5cqw, 80px));
+}
+.workspace07 .rail-controls10 { transform: translateY(-34px); }
+
+/* The planner remains part of the calendar, not a separate floating card. */
+.workspace07 .calendar-nav19 { display: flex; justify-content: flex-end; gap: 6px; margin-top: 12px; }
+.workspace07 .calendar-nav19 button {
+  display: grid; place-items: center; width: 44px; height: 44px; padding: 0;
+  border: 0; border-radius: 0; background: #f5f7f4; color: #10243b; cursor: pointer;
+}
+.workspace07 .calendar-nav19 button:last-child { background: #f0cf4e; }
+.workspace07 .calendar-nav19 button:hover { background: #ffe47d; }
+.workspace07 .calendar-nav19 svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 2; }
+.workspace07 .calendar07 .weekdays { margin-top: 4px; }
+.workspace07 .calendar-grid button.has-plan19::after {
+  display: block; left: auto; right: 7px; bottom: 6px; width: 5px; height: 5px;
+  background: #f0cf4e;
+}
+.workspace07 .calendar-grid button.has-plan19[aria-pressed='true']::after { background: #b17500; }
+.workspace07 .calendar-plans19 { margin-top: 29px; }
+.workspace07 .calendar-plans-head19 { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.workspace07 .calendar-plans-head19 h3 { margin: 0; color: inherit; font-size: clamp(24px, 2.1vw, 32px); font-weight: 800; }
+.workspace07 .calendar-plans-head19 span { color: inherit; font-size: 14px; font-variant-numeric: tabular-nums; }
+.workspace07 #calendar-plan-list19 { display: grid; gap: 8px; margin: 16px 0 0; padding: 0; list-style: none; }
+.workspace07 #calendar-plan-list19:empty { margin: 0; }
+.workspace07 #calendar-plan-list19 li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 4px 0 4px 12px; background: #243b4f; color: #f8faf7; }
+.workspace07 #calendar-plan-list19 li span { overflow-wrap: anywhere; white-space: pre-wrap; font-size: 15px; line-height: 1.5; }
+.workspace07 #calendar-plan-list19 button { display: grid; place-items: center; flex: 0 0 44px; width: 44px; height: 44px; border: 0; background: transparent; color: inherit; cursor: pointer; }
+.workspace07 #calendar-plan-list19 button:hover { color: #f0cf4e; }
+.workspace07 #calendar-plan-list19 button svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; }
+.workspace07 #calendar-plan-empty19 { margin: 14px 0 0; color: #c5d1d3; font-size: 13px; }
+.workspace07 #calendar-plan-form19 { display: flex; margin-top: 16px; }
+.workspace07 #calendar-plan-input19 { flex: 1 1 auto; min-width: 0; min-height: 48px; padding: 12px; border: 0; border-radius: 0; background: #f5f7f4; color: #10243b; font: inherit; }
+.workspace07 #calendar-plan-input19::placeholder { color: #526775; opacity: 1; }
+.workspace07 #calendar-plan-add19 { flex: 0 0 auto; min-width: 66px; min-height: 48px; padding: 0 16px; border: 0; border-radius: 0; background: #f0cf4e; color: #10243b; font: inherit; font-weight: 700; cursor: pointer; }
+.workspace07 #calendar-plan-add19:hover { background: #ffe47d; }
+.workspace07 #calendar-plan-status19 { margin: 7px 0 0; color: inherit; font-size: 13px; }
+.workspace07 #calendar-plan-status19:empty { display: none; }
+.workspace07 .calendar-plans19 :is(button, input):focus-visible,
+.workspace07 .calendar-nav19 button:focus-visible { outline: 3px solid #f0cf4e; outline-offset: 3px; }
+body:not(.dark) .workspace07 #calendar-plan-empty19 { color: #465e6f; }
+body:not(.dark) .workspace07 .calendar-grid button.has-plan19[aria-pressed='true']::after { background: #f0cf4e; }
+body:not(.dark) .workspace07 #calendar-plan-list19 li { background: #dae4e8; color: #10243b; }
+body:not(.dark) .workspace07 #calendar-plan-input19 { background: #fff; }
+
+@media (max-width: 700px) {
+  .workspace07 .rail-controls10 { transform: translateY(-16px); }
+  .workspace07 .calendar-column07 .glass-object12 {
+    width: min(25%, 86px);
+    top: calc(-12% + min(30.68cqw, 115.05px) - min(32.8cqw, 112.832px));
+    right: calc(min(26cqw, 97.5px) - min(12.5cqw, 43px));
+  }
+}

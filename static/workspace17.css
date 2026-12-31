@@ -1,0 +1,43 @@
+/* Fit the English copy inside the existing editorial layout. */
+html[lang="en"] .native-title > img { display: none; }
+html[lang="en"] .native-title > span {
+  position: absolute;
+  left: 4%;
+  top: 49.5%;
+  width: 61%;
+  height: auto;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+  color: #e7efeb;
+  font: 800 6.35cqw/1.14 Arial, sans-serif;
+  letter-spacing: -.045em;
+}
+html[lang="en"] .native-date { font-size: 2.12cqw; }
+html[lang="en"] .native-weather { font-size: .72cqw; }
+html[lang="en"] .native-type > text { font-size: 20px; }
+html[lang="en"] .native-scene button { font-size: 1.25cqw; }
+html[lang="en"] .workspace07 .launcher-header07 h2 { font-size: clamp(28px, 2.6vw, 43px); }
+html[lang="en"] .workspace07 .calendar07 .section-head07 h2 { font-size: clamp(26px, 3vw, 45px); letter-spacing: -.05em; }
+html[lang="en"] .workspace07 .section-head07 p { font-size: clamp(13px, 1.05vw, 17px); }
+html[lang="en"] .workspace07 .note-status07 { gap: 10px; }
+html[lang="en"] .workspace07 .advert-copy07 h2 { font-size: 18px; }
+
+@media (max-width: 900px) {
+  html[lang="en"] .native-title > span {
+    position: static;
+    width: auto;
+    font-size: clamp(29px, 8vw, 55px);
+    line-height: 1.15;
+    letter-spacing: -.04em;
+  }
+  html[lang="en"] .native-date { font-size: 13px; }
+  html[lang="en"] .native-weather { font-size: 10px; }
+  html[lang="en"] .native-scene button { font-size: 14px; }
+}
+@media (max-width: 700px) {
+  html[lang="en"] .workspace07 .calendar07 .section-head07 h2 { font-size: clamp(25px, 8vw, 34px); }
+  html[lang="en"] .workspace07 .note-status07 { gap: 7px; font-size: 12px; }
+  html[lang="en"] .workspace07 .note-status07 button { font-size: 12px; }
+  html[lang="en"] .native-search input { font-size: 12px; }
+}

@@ -1,0 +1,62 @@
+/* Hidden slides no longer force every visible feature to be as tall as the calendar. */
+body.dark .workspace07 .workspace-grid07,
+body:not(.dark) .workspace07 .workspace-grid07 { align-items: flex-start; }
+body.dark .workspace07 .workspace-grid07.is-sized21,
+body:not(.dark) .workspace07 .workspace-grid07.is-sized21 { height: var(--feature-height21); }
+body.dark .workspace07 .workspace-grid07.is-shrinking21,
+body:not(.dark) .workspace07 .workspace-grid07.is-shrinking21 { transition: height .3s ease; }
+.workspace07 .feature-deck10 { padding-bottom: clamp(30px, 3vw, 48px); }
+.workspace07 .feature-deck10::after {
+  content: ''; position: absolute; z-index: -1; bottom: -28px; left: 15%; width: 56%; height: clamp(250px, 28vw, 470px);
+  background: url('cyber-mist14.webp') center / 100% 100% no-repeat; pointer-events: none;
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 32%, #000 78%, transparent);
+  mask-image: linear-gradient(to bottom, transparent, #000 32%, #000 78%, transparent);
+  animation: mist-feature21 20s ease-in-out -6s infinite; animation-play-state: paused;
+}
+.workspace07 .feature-deck10.is-mist-running21::after { animation-play-state: running; }
+
+/* The existing fine-grain mist crosses the section edge over the photograph only. */
+.workspace07 .particle-bridge21 { position: relative; z-index: 3; height: 0; pointer-events: none; }
+.workspace07 .particle-field21 {
+  position: absolute; top: -150px; left: var(--gutter09); width: calc(51% - var(--gutter09)); height: 330px;
+  overflow: hidden; pointer-events: none;
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 24%, #000 72%, transparent);
+  mask-image: linear-gradient(to bottom, transparent, #000 24%, #000 72%, transparent);
+}
+.workspace07 .particle-wisp21 {
+  position: absolute; inset: -35% 0 auto; width: 100%; height: 145%;
+  background: url('cyber-mist14.webp') center / 100% 100% no-repeat;
+  opacity: .65; pointer-events: none; animation-play-state: paused;
+}
+.workspace07 .particle-wisp-a21 { animation: mist-flow-a21 18s ease-in-out -5s infinite; animation-play-state: paused; }
+.workspace07 .particle-wisp-b21 { left: 18%; width: 83%; animation: mist-flow-b21 23s ease-in-out -13s infinite; animation-play-state: paused; }
+.workspace07 .particle-field21.is-running21 .particle-wisp21 { animation-play-state: running; }
+@keyframes mist-flow-a21 {
+  0% { opacity: 0; transform: translate3d(-6%, -40px, 0) rotate(-5deg); }
+  22% { opacity: .85; }
+  42% { transform: translate3d(3%, 9px, 0) rotate(3deg); }
+  70% { opacity: .7; transform: translate3d(-2%, 38px, 0) rotate(-3deg); }
+  100% { opacity: 0; transform: translate3d(5%, 92px, 0) rotate(3deg); }
+}
+@keyframes mist-flow-b21 {
+  0% { opacity: 0; transform: translate3d(6%, -48px, 0) rotate(5deg) scale(.94); }
+  24% { opacity: .55; }
+  46% { transform: translate3d(-5%, 4px, 0) rotate(-4deg) scale(1); }
+  74% { opacity: .48; transform: translate3d(4%, 54px, 0) rotate(3deg) scale(1.04); }
+  100% { opacity: 0; transform: translate3d(-3%, 100px, 0) rotate(-2deg) scale(1.08); }
+}
+@keyframes mist-feature21 {
+  0% { opacity: .18; transform: translate3d(-4%, -35px, 0) rotate(-3deg); }
+  35% { opacity: .63; transform: translate3d(3%, 2px, 0) rotate(2deg); }
+  70% { opacity: .53; transform: translate3d(-2%, 30px, 0) rotate(-2deg); }
+  100% { opacity: .18; transform: translate3d(4%, 62px, 0) rotate(3deg); }
+}
+@media (max-width: 700px) {
+  .workspace07 .feature-deck10::after { left: -4%; width: 104%; height: 300px; }
+  .workspace07 .particle-field21 { top: -105px; width: calc(100% - var(--gutter09) - var(--gutter09)); height: 255px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .workspace07 .feature-deck10::after { animation: none !important; opacity: .35; }
+  .workspace07 .particle-wisp21 { animation: none !important; opacity: .4; }
+  .workspace07 .particle-wisp-b21 { opacity: .2; }
+}

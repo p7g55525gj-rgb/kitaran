@@ -1,0 +1,28 @@
+/* Align the visible base to the first glass, including each image's transparent margins. */
+.workspace07 .calendar-column07 { container-type: inline-size; }
+.workspace07 .calendar-column07 .glass-object12 {
+  top: calc(-23% + min(27.14cqw, 177px) - min(41.984cqw, 249.28px));
+  /* Match the horizontal center of the 01/02 artwork, without changing the base height. */
+  right: calc(min(23cqw, 150px) - min(16cqw, 95px));
+}
+
+/* Give the horizontal scroller extra room above its content without moving the row down.
+   Otherwise overflow-y clips the raised tip of the branch. */
+.workspace07 .feature-deck10 { --branch-clearance16: 92px; }
+.workspace07 .rail-head10 { position: relative; z-index: 2; pointer-events: none; }
+.workspace07 .rail-head10 :is(.rail-title10, .rail-controls10) { pointer-events: auto; }
+body.dark .workspace07 .workspace-grid07,
+body:not(.dark) .workspace07 .workspace-grid07 {
+  margin-top: calc(-1 * var(--branch-clearance16));
+  padding-top: calc(34px + var(--branch-clearance16));
+}
+@media (max-width: 700px) {
+  .workspace07 .feature-deck10 { --branch-clearance16: 70px; }
+  .workspace07 .calendar-column07 .glass-object12 {
+    top: calc(-12% + min(30.68cqw, 115.05px) - min(40.672cqw, 136.448px));
+    right: calc(min(26cqw, 97.5px) - min(15.5cqw, 52px));
+    width: min(31%, 104px);
+  }
+  body.dark .workspace07 .workspace-grid07,
+  body:not(.dark) .workspace07 .workspace-grid07 { padding-top: calc(30px + var(--branch-clearance16)); }
+}

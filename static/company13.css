@@ -1,0 +1,27 @@
+:root { color-scheme: dark; font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', sans-serif; background: #0d2030; color: #f5f7f3; }
+* { box-sizing: border-box; }
+body { margin: 0; background: linear-gradient(135deg,#0a1a2a,#1b3a4d); }
+a { color: inherit; }
+.company-header13 { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 24px clamp(20px,5vw,84px); background: #122a34; }
+.company-brand13 { font: 800 clamp(27px,3vw,44px)/1 Arial,sans-serif; letter-spacing: -.055em; text-decoration: none; }
+.company-brand13 span { color: #d99770; }
+.company-back13 { font-size: 14px; font-weight: 700; text-decoration: none; }
+.company-back13:hover { color: #efd047; }
+:focus-visible { outline: 3px solid #f0cf4e; outline-offset: 4px; }
+.company-page13 { width: min(1600px,calc(100% - 2 * clamp(20px,5vw,84px))); margin: clamp(32px,4vw,64px) auto 100px; }
+.company-photo13 { position: relative; height: clamp(300px,37vw,560px); overflow: hidden; }
+.company-photo13 img { width: 100%; height: 100%; object-fit: cover; object-position: center 56%; filter: brightness(.78); }
+.company-photo13 span { position: absolute; left: 20px; bottom: 18px; font-size: 11px; }
+.company-intro13 { position: relative; max-width: 900px; margin-top: -48px; padding: clamp(26px,4vw,64px); background: #f1f4ef; color: #122b3a; }
+.company-badge13 { display: inline-block; padding: 7px 10px; background: #f0cf4e; color: #10243b; font-size: 12px; font-weight: 700; }
+.company-kicker13 { margin: 25px 0 4px; font-size: 18px; font-weight: 700; }
+.company-intro13 h1 { margin: 0; font: 800 clamp(48px,8vw,112px)/1 Arial,sans-serif; letter-spacing: -.055em; }
+.company-intro13 > p:last-child { margin: 18px 0 0; line-height: 1.8; }
+.company-detail13 { display: grid; grid-template-columns: minmax(180px,1fr) minmax(0,2fr); gap: clamp(30px,6vw,90px); padding: clamp(48px,6vw,100px) 0 0; }
+.company-detail13 h2 { margin: 0; font-size: clamp(28px,3vw,46px); }
+.company-detail13 p { max-width: 52em; margin: 0 0 18px; line-height: 1.9; }
+.company-note13 { color: #c6d4d8; font-size: 14px; }
+.company-cta13 { display: inline-flex; align-items: center; justify-content: center; gap: 20px; min-height: 56px; margin-top: 12px; padding: 12px 20px; border: 0; background: #f0cf4e; color: #10243b; font: inherit; font-weight: 700; text-decoration: none; }
+.company-cta13[hidden] { display: none; }
+.company-cta13:disabled { background: #637782; color: #f0f3ef; cursor: not-allowed; }
+@media (max-width: 650px) { .company-header13 { padding: 20px; } .company-photo13 { height: 270px; } .company-intro13 { margin-top: -26px; } .company-intro13 h1 { font-size: clamp(42px,11vw,64px); } .company-detail13 { grid-template-columns: 1fr; gap: 20px; } }

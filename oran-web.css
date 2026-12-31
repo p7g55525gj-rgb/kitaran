@@ -1,0 +1,61 @@
+/* The mascot's media geometry is shared with revision-25; only the host is
+   fixed to the standalone webpage instead of the desktop app's shell. */
+.mascot {
+  position: fixed;
+  z-index: 8;
+  left: var(--oran-left, -35px);
+  bottom: calc(var(--oran-bottom, 0px) + 32px);
+  width: var(--oran-width, clamp(210px, 26vw, 360px));
+  aspect-ratio: 16 / 9;
+  pointer-events: none;
+  isolation: isolate;
+  font-family: -apple-system, BlinkMacSystemFont, "Noto Sans JP", "Helvetica Neue", Arial, sans-serif;
+}
+.oran-layer { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; pointer-events: none; }
+.oran-layer.active { opacity: 1; }
+.oran-layer.active.oran-presentation-underlay { opacity: .01; }
+.oran-hit { position: absolute; inset: 0; width: 100%; height: 100%; background: transparent; border: 0; pointer-events: auto; clip-path: polygon(31% 0,70% 0,77% 32%,80% 100%,20% 100%,24% 32%); cursor: pointer; }
+.oran-audio { position: absolute; left: 42px; bottom: 10px; width: 30px; height: 30px; padding: 6px; background: #10252bd9; color: white; border: 0; border-radius: 50%; pointer-events: auto; }
+.oran-audio:hover { background: #28434a; }
+.oran-audio svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; width: 100%; height: 100%; }
+.oran-audio .audio-waves { display: none; }
+.oran-audio[aria-pressed="true"] .audio-waves { display: block; }
+.oran-audio[aria-pressed="true"] .audio-off { display: none; }
+.oran-touch-cue { position: absolute; inset: -5% -3%; pointer-events: none; }
+.oran-touch-cue::after { content: ''; position: absolute; left: 72%; top: 15%; width: 6px; height: 6px; border-radius: 50%; background: #f5d66a; opacity: 0; transition: opacity .16s ease; }
+.oran-awaiting .oran-touch-cue::after { opacity: 1; }
+.oran-touch-ping { position: absolute; left: calc(72% - 5px); top: calc(15% - 5px); width: 16px; height: 16px; border: 1.5px solid #f5d66a; border-radius: 50%; opacity: 0; transform: scale(.45); }
+.oran-touch-pop .oran-touch-ping { animation: oran-touch-ping .55s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes oran-touch-ping { 0% { opacity: 0; transform: scale(.4); } 25% { opacity: .95; } 100% { opacity: 0; transform: scale(1.9); } }
+
+/* The hint is text only. Its close button appears on hover/focus, and remains
+   available on touch devices where hover is not possible. */
+.oran-hint { position: absolute; z-index: 1; left: 36px; top: 28%; display: flex; align-items: flex-start; gap: 4px; color: #fff; font-size: 10px; font-weight: 700; line-height: 1.45; white-space: pre-line; text-shadow: 0 1px 3px rgba(0,0,0,.9); pointer-events: auto; }
+.oran-hint-close { flex: none; width: 20px; height: 20px; margin: -3px 0 0; padding: 3px; border: 0; background: transparent; color: #fff; opacity: 0; pointer-events: none; }
+.oran-hint-close svg { display: block; width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; filter: drop-shadow(0 1px 2px rgba(0,0,0,.9)); }
+.oran-hint:hover .oran-hint-close, .oran-hint:focus-within .oran-hint-close { opacity: 1; pointer-events: auto; }
+.oran-caption { position: absolute; left: 50%; bottom: -31px; display: flex; align-items: center; gap: 5px; min-height: 30px; transform: translateX(-50%); color: #f7f8f3; font-size: 13px; font-weight: 700; line-height: 1; white-space: nowrap; }
+.oran-caption > span { padding: 7px 2px 7px 7px; background: #112a33; }
+.oran-info-button { display: grid; place-items: center; width: 30px; height: 30px; padding: 4px; border: 0; background: #112a33; color: #f6f7f2; pointer-events: auto; }
+.oran-info-button:hover, .oran-info-button:focus-visible { color: #f1d468; }
+.oran-info-button svg, .oran-info-close svg { width: 100%; height: 100%; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.oran-audio:focus-visible, .oran-hit:focus-visible, .oran-info-button:focus-visible, .oran-hint-close:focus-visible { outline: 2px solid #f3de62; outline-offset: 2px; }
+
+.oran-dialog { width: min(560px,calc(100vw - 32px)); max-height: min(78vh,720px); padding: 28px; border: 0; background: #122c36; color: #f4f6f0; overflow: auto; overscroll-behavior: contain; font-family: -apple-system, BlinkMacSystemFont, "Noto Sans JP", "Helvetica Neue", Arial, sans-serif; }
+.oran-dialog::backdrop { background: rgba(3,13,17,.7); }
+.oran-dialog-head { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.oran-dialog h2 { margin: 0; font-size: clamp(25px,3vw,34px); line-height: 1.15; letter-spacing: -.04em; }
+.oran-info-close { flex: none; width: 38px; height: 38px; padding: 9px; border: 0; background: #213f49; color: #fff; }
+.oran-info-close:hover { background: #34545d; }
+.oran-intro { margin: 22px 0 25px; font-size: 15px; line-height: 1.8; }
+.oran-facts { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 22px 28px; }
+.oran-facts h3 { margin: 0 0 6px; color: #f1d468; font-size: 13px; line-height: 1.4; }
+.oran-facts p { margin: 0; color: #f3f5ef; font-size: 13px; line-height: 1.75; }
+.oran-sources { display: flex; flex-wrap: wrap; gap: 6px 10px; margin: 25px 0 0; font-size: 11px; line-height: 1.6; color: #ced9d4; }
+.oran-sources a { color: #e6ece4; text-decoration: underline; text-underline-offset: 3px; }
+@media (hover: none), (pointer: coarse) {
+  .oran-hint { left: 72%; width: max-content; max-width: none; white-space: pre-line; }
+  .oran-hint-close { position: absolute; left: auto; right: -20px; top: 0; opacity: 1; pointer-events: auto; }
+}
+@media (max-width: 600px) { .mascot { left: -20px; } .oran-hint { top: 26%; } .oran-dialog { padding: 23px; } .oran-facts { grid-template-columns: 1fr; gap: 18px; } }
+@media (prefers-reduced-motion: reduce) { .oran-touch-cue::before, .oran-touch-cue::after { transition: none; } .oran-touch-pop .oran-touch-ping { animation: none; } }

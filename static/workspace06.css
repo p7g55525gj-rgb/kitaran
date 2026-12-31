@@ -1,0 +1,208 @@
+/* A separate, functional workspace. Nothing in this file styles the fixed hero. */
+.workspace06 {
+  --desk-bg: #e7ebe3;
+  --desk-ink: #19312f;
+  --desk-muted: #526a63;
+  --desk-line: #b4c4b9;
+  --desk-paper: #f3f4ed;
+  --desk-paper-line: #d8e0d7;
+  --desk-accent: #b66d4b;
+  --desk-soft: #d8e1d7;
+  color: var(--desk-ink);
+  background: var(--desk-bg);
+}
+body.dark .workspace06 {
+  --desk-bg: #1a3031;
+  --desk-ink: #edf3ed;
+  --desk-muted: #b9cbc2;
+  --desk-line: #4b6660;
+  --desk-paper: #213b3a;
+  --desk-paper-line: #3c5852;
+  --desk-accent: #e3a27b;
+  --desk-soft: #284542;
+}
+.workspace06 .desk { position: relative; padding: 0 clamp(24px, 5.2vw, 90px) 76px; }
+.workspace06 .desk::before { content: ''; position: absolute; inset: 0 0 auto; height: 3px; background: #c57b56; transform-origin: left; }
+@media (prefers-reduced-motion: no-preference) {
+  .workspace-motion .workspace06 .desk::before { transform: scaleX(.2); transition: transform .9s cubic-bezier(.2,.7,.2,1); }
+  .workspace06 .desk.is-visible::before { transform: scaleX(1); }
+}
+.workspace06 .desk-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; min-height: 157px; padding: 25px 0 29px; }
+.workspace06 .desk-heading-label { margin: 0 0 4px; color: var(--desk-muted); font-size: 13px; letter-spacing: .08em; }
+.workspace06 .desk-heading h2 { margin: 0; color: var(--desk-ink); font-size: clamp(36px, 4.1vw, 58px); font-weight: 650; letter-spacing: -.055em; line-height: 1.12; }
+.workspace06 .desk-heading h2 span { color: var(--desk-accent); }
+.workspace06 .desk-heading-right { display: flex; align-items: center; gap: clamp(24px, 4vw, 64px); padding-bottom: 3px; font-size: 13px; }
+.workspace06 .desk-heading-right time { font-variant-numeric: tabular-nums; color: var(--desk-muted); white-space: nowrap; }
+.workspace06 .desk-heading-right a { display: flex; align-items: center; gap: 12px; color: inherit; text-decoration: none; white-space: nowrap; padding: 3px 0; }
+.workspace06 .desk-heading-right a > span:last-child { border-bottom: 1px solid var(--desk-line); padding: 7px 0; }
+.workspace06 .desk-heading-right a > span:last-child span { margin-left: 18px; }
+.workspace06 .desk-scene-thumb { display: block; flex: 0 0 46px; width: 46px; height: 46px; border: 1px solid var(--desk-line); background: var(--scene-image) 68% center / cover; }
+.workspace06 .desk-grid { display: grid; grid-template-columns: minmax(0,1.18fr) minmax(270px,.78fr) minmax(260px,.62fr); grid-template-areas: 'tasks calendar favorites' 'notes notes ad'; align-items: stretch; }
+.workspace06 .desk-grid > * { min-width: 0; }
+.workspace06 h3 { margin: 0; color: inherit; font-size: 24px; line-height: 1.2; font-weight: 650; letter-spacing: -.04em; }
+.workspace06 .desk-help { margin: 8px 0 0; color: var(--desk-muted); font-size: 13px; }
+.workspace06 .desk-text-button { border: 0; padding: 7px 0; min-height: 38px; background: transparent; color: inherit; text-decoration: underline; text-underline-offset: 5px; font-size: 13px; white-space: nowrap; }
+.workspace06 .desk-text-button:hover, .workspace06 .desk-heading-right a:hover { color: var(--desk-accent); }
+
+/* The ring encodes real task completion, rather than being a decorative badge. */
+.workspace06 .desk-tasks { grid-area: tasks; min-height: 375px; padding: 28px clamp(24px,2.5vw,42px) 25px 0; border-top: 1px solid var(--desk-line); border-right: 1px solid var(--desk-line); }
+.workspace06 .task-head { display: flex; justify-content: space-between; align-items: start; gap: 20px; }
+.workspace06 .task-progress { position: relative; flex: 0 0 86px; width: 86px; height: 86px; color: var(--desk-ink); }
+.workspace06 .task-progress::before { content: ''; position: absolute; inset: -6px; border: 1px solid var(--desk-line); border-radius: 50%; opacity: .38; }
+.workspace06 .task-progress svg { display: block; width: 100%; height: 100%; overflow: visible; transform: rotate(-90deg); }
+.workspace06 .task-progress circle { fill: none; stroke-width: 2; }
+.workspace06 .task-track { stroke: var(--desk-line); }
+.workspace06 .task-progress-line { stroke: var(--desk-accent); stroke-dasharray: 100; stroke-dashoffset: 100; transition: stroke-dashoffset .42s ease; }
+.workspace06 .task-progress-inner { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; flex-direction: column; line-height: 1.2; }
+.workspace06 .task-progress-inner span { font: 500 17px/1.1 Arial,sans-serif; font-variant-numeric: tabular-nums; }
+.workspace06 .task-progress-inner small { margin-top: 5px; color: var(--desk-muted); font-size: 10px; }
+.workspace06 .todo-list { max-height: 225px; overflow-y: auto; margin: 16px 0 0; padding: 0; list-style: none; }
+.workspace06 .todo-list li { display: flex; gap: 13px; align-items: center; min-height: 52px; border-bottom: 1px solid var(--desk-line); font-size: 15px; }
+.workspace06 .todo-list input { flex: 0 0 19px; width: 19px; height: 19px; margin: 0; accent-color: #b96f4e; cursor: pointer; }
+.workspace06 .todo-list li > span { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.workspace06 .todo-list input:checked + span { color: var(--desk-muted); text-decoration: line-through; text-decoration-thickness: 1px; }
+.workspace06 .todo-list .remove { flex: 0 0 40px; width: 40px; height: 40px; margin-left: auto; border: 0; background: transparent; color: var(--desk-muted); font-size: 21px; }
+.workspace06 .todo-list .remove:hover { color: var(--desk-accent); }
+.workspace06 .add-todo { display: flex; align-items: center; gap: 10px; margin-top: 15px; }
+.workspace06 .add-todo input { flex: 1; width: auto; min-width: 0; min-height: 45px; border: 0; border-bottom: 1px solid var(--desk-line); outline: 0; background: transparent; color: var(--desk-ink); font-size: 15px; }
+.workspace06 .add-todo input::placeholder, .workspace06 .notes-paper input::placeholder, .workspace06 .notes-paper textarea::placeholder { color: var(--desk-muted); opacity: 1; }
+.workspace06 .add-todo input:focus { border-bottom-color: var(--desk-accent); }
+.workspace06 .add-todo button { flex: 0 0 44px; width: 44px; height: 44px; border: 1px solid var(--desk-line); background: transparent; color: var(--desk-ink); font-size: 24px; line-height: 1; }
+.workspace06 .add-todo button:hover { border-color: var(--desk-accent); color: var(--desk-accent); }
+@keyframes task-check { 0% { opacity: .55; transform: translateX(-3px); } 100% { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: no-preference) { .workspace06 .todo-list .just-completed > span { animation: task-check .32s ease-out; } }
+
+/* Calendar: a single dark instrument, with today and the selection distinguished. */
+.workspace06 .desk-calendar { grid-area: calendar; min-height: 375px; margin: 0; padding: 28px clamp(22px,2.2vw,36px) 24px; border: 0; background: #102d31; color: #edf3ed; }
+.workspace06 .calendar-header, .workspace06 .favorites-head { display: flex; align-items: start; justify-content: space-between; gap: 12px; }
+.workspace06 .calendar-header .desk-text-button { color: #d0ded4; }
+.workspace06 .calendar-header .desk-text-button:hover { color: #e3a27b; }
+.workspace06 .calendar-summary { position: relative; display: flex; align-items: center; gap: 20px; min-height: 104px; margin-top: 12px; border-bottom: 1px solid #46625e; }
+.workspace06 .calendar-summary::after { content: ''; position: absolute; right: 0; top: 18px; width: 74px; height: 66px; opacity: .18; pointer-events: none; background: radial-gradient(circle,#cbded2 .7px,transparent 1px) 0 0/6px 6px; mask-image: linear-gradient(90deg,transparent,#000); }
+.workspace06 .calendar-summary strong { font: 400 67px/.95 Arial,sans-serif; letter-spacing: -.06em; font-variant-numeric: tabular-nums; }
+.workspace06 .calendar-summary div { display: flex; flex-direction: column; gap: 3px; color: #cfdfd5; font-size: 12px; }
+.workspace06 .calendar-summary p { margin: 0; font-size: 13px; }
+.workspace06 .calendar-summary #calendar-selection { color: #e8a782; }
+.workspace06 .weekdays, .workspace06 .calendar-grid { display: grid; grid-template-columns: repeat(7,minmax(0,1fr)); align-items: center; gap: 2px; text-align: center; }
+.workspace06 .weekdays { margin-top: 14px; color: #b9cbc2; font-size: 11px; }
+.workspace06 .calendar-grid { margin-top: 6px; font: 400 13px/1 Arial,sans-serif; font-variant-numeric: tabular-nums; }
+.workspace06 .calendar-grid span, .workspace06 .calendar-grid button { display: grid; place-items: center; width: 100%; height: 34px; min-height: 34px; padding: 0; border: 0; border-radius: 0; background: transparent; color: #edf3ed; }
+.workspace06 .calendar-grid button { position: relative; cursor: pointer; }
+.workspace06 .calendar-grid button::before { content: ''; position: absolute; inset: 2px; width: 29px; height: 29px; margin: auto; border: 1px solid transparent; border-radius: 50%; pointer-events: none; }
+.workspace06 .calendar-grid button.today::before { border-color: #df9a73; }
+.workspace06 .calendar-grid button[aria-pressed='true'] { color: #102d31; }
+.workspace06 .calendar-grid button[aria-pressed='true']::before { z-index: 0; background: #edf3ed; border-color: #edf3ed; }
+.workspace06 .calendar-grid button > span { z-index: 1; color: inherit; }
+.workspace06 .calendar-grid button:hover:not([aria-pressed='true'])::before { border-color: #b9cbc2; }
+
+/* A compact, editable launcher instead of a row of identical cards. */
+.workspace06 .desk-favorites { grid-area: favorites; display: flex; flex-direction: column; gap: 0; margin: 0; padding: 28px 0 26px clamp(24px,2.3vw,38px); border: 0; border-top: 1px solid var(--desk-line); }
+.workspace06 .desk-favorites .desk-help { margin-bottom: 10px; }
+.workspace06 .link-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 18px; align-content: start; }
+.workspace06 .quick-slot { position: relative; min-width: 0; border-bottom: 1px solid var(--desk-line); }
+.workspace06 .quick-link { display: flex; min-height: 86px; padding: 9px 2px; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 6px; border: 0; border-radius: 0; color: var(--desk-ink); background: transparent; text-decoration: none; font-size: 13px; }
+.workspace06 .quick-link:hover { color: var(--desk-accent); background: transparent; }
+.workspace06 .quick-link .link-icon { display: grid; place-items: center; width: 35px; height: 35px; border: 1px solid var(--desk-line); border-radius: 50%; color: inherit; font: 500 18px/1 Arial,sans-serif; }
+.workspace06 .quick-label { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.workspace06 .quick-actions { position: absolute; z-index: 2; right: 0; top: 5px; display: none; grid-template-columns: repeat(2,30px); gap: 3px; }
+.workspace06 .links-card.editing .quick-actions { display: grid; }
+.workspace06 .quick-actions button { display: grid; place-items: center; width: 30px; height: 30px; padding: 0; border: 1px solid var(--desk-line); background: var(--desk-bg); color: var(--desk-ink); font-size: 15px; line-height: 1; }
+.workspace06 .quick-actions button:hover { border-color: var(--desk-accent); color: var(--desk-accent); }
+.workspace06 .quick-actions button:disabled { opacity: .35; cursor: default; }
+.workspace06 .quick-actions svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; }
+.workspace06 .quick-actions .link-delete { position: static; border-radius: 0; }
+.workspace06 .empty-link { position: relative; display: flex; align-items: flex-start; justify-content: space-between; flex-direction: column; min-height: 86px; padding: 9px 2px; border: 0; border-bottom: 1px dashed var(--desk-line); background: transparent; color: var(--desk-muted); font-size: 13px; }
+.workspace06 .empty-link .link-icon { display: grid; place-items: center; width: 35px; height: 35px; border: 1px solid var(--desk-line); border-radius: 50%; font-size: 22px; }
+.workspace06 .empty-link:hover { color: var(--desk-accent); }
+.workspace06 .favorites-hint { margin: auto 0 0; padding-top: 14px; color: var(--desk-muted); font-size: 12px; }
+
+/* The note is a writing surface, not another dashboard tile. */
+.workspace06 .desk-notes { grid-area: notes; display: grid; grid-template-columns: minmax(160px,.36fr) minmax(0,1fr); gap: 24px; min-height: 280px; margin: 18px 0 0; padding: 28px clamp(24px,2.7vw,42px); border: 0; background: var(--desk-paper); color: var(--desk-ink); }
+.workspace06 .notes-side { display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
+.workspace06 .notes-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; color: var(--desk-muted); font-size: 12px; }
+.workspace06 .notes-actions button { color: var(--desk-ink); }
+.workspace06 .notes-paper { min-width: 0; }
+.workspace06 .notes-paper .memo-title { display: block; width: 100%; min-height: 43px; margin: 0; padding: 0; border: 0; border-bottom: 1px solid var(--desk-line); background: transparent; color: var(--desk-ink); font-size: 15px; font-weight: 650; }
+.workspace06 .notes-paper textarea { display: block; width: 100%; min-height: 126px; padding: 9px 0; border: 0; background-color: transparent; background-image: repeating-linear-gradient(to bottom, transparent 0 30px, var(--desk-paper-line) 30px 31px); color: var(--desk-ink); font-size: 15px; line-height: 31px; resize: vertical; }
+.workspace06 .notes-paper :is(input,textarea):focus { outline: 2px solid var(--desk-accent); outline-offset: 3px; }
+.workspace06 .memo-save { min-height: 40px; margin-top: 12px; padding: 0; border: 0; border-bottom: 1px solid var(--desk-line); background: transparent; color: var(--desk-ink); font-size: 13px; }
+.workspace06 .memo-save span { margin-left: 18px; }
+.workspace06 .memo-save:hover { border-color: var(--desk-accent); color: var(--desk-accent); }
+.workspace06 .memo-history { max-height: 180px; margin-top: 0; overflow: auto; color: var(--desk-muted); font-size: 13px; }
+.workspace06 .memo-history ul { margin: 0; padding: 0; list-style: none; }
+.workspace06 .memo-history li { padding: 10px 0; border-bottom: 1px solid var(--desk-line); cursor: pointer; }
+.workspace06 .memo-history li strong, .workspace06 .memo-history li time { display: block; }
+.workspace06 .memo-history li strong { color: var(--desk-ink); }
+.workspace06 .memo-history li p { margin: 4px 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.workspace06 .history-entry { display: block; width: 100%; padding: 0; border: 0; background: transparent; color: inherit; text-align: left; }
+.workspace06 .history-entry:hover strong { color: var(--desk-accent); }
+
+/* A single existing advertising example. The contour artwork is not an ad image. */
+.workspace06 .desk-ad { grid-area: ad; position: relative; display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 24px; min-height: 280px; margin: 18px 0 0 18px; padding: 28px clamp(24px,2.2vw,36px); overflow: hidden; border: 0; border-radius: 0; background: #c98762; color: #172d2b; }
+.workspace06 .desk-ad::before { display: none; }
+.workspace06 .desk-ad-copy { position: relative; z-index: 1; }
+.workspace06 .desk-ad .ad-label { display: inline-block; padding: 3px 7px; border: 1px solid currentColor; font-size: 11px; line-height: 1.2; }
+.workspace06 .desk-ad h3 { margin-top: 16px; font-size: 14px; font-weight: 500; }
+.workspace06 .desk-ad strong { display: block; margin-top: 3px; font-size: clamp(27px,3vw,42px); line-height: 1.1; letter-spacing: -.04em; }
+.workspace06 .desk-ad p { margin: 8px 0 0; font-size: 13px; }
+.workspace06 .desk-ad > a { position: relative; z-index: 1; margin-left: 0; padding-bottom: 5px; border-bottom: 1px solid currentColor; color: inherit; text-decoration: none; white-space: nowrap; font-size: 13px; }
+.workspace06 .desk-ad > a span { margin-left: 25px; }
+.workspace06 .desk-ad-graphic { position: absolute; top: -14%; right: -17%; width: 83%; color: #704f3d; opacity: .27; pointer-events: none; transform: rotate(-12deg); transition: transform .6s ease; }
+.workspace06 .desk-ad-graphic svg { display: block; width: 100%; height: auto; }
+.workspace06 .desk-ad:hover .desk-ad-graphic { transform: rotate(-7deg); }
+
+/* One accessible form edits the existing {name, url, icon} storage shape. */
+.link-dialog { width: min(440px,calc(100% - 32px)); max-height: min(90vh,700px); padding: 0; border: 1px solid var(--rule); background: var(--surface); color: var(--ink); }
+.link-dialog::backdrop { background: rgba(6,17,19,.68); }
+.link-dialog form { padding: 28px; }
+.link-dialog-header { display: flex; align-items: start; justify-content: space-between; gap: 15px; margin-bottom: 20px; }
+.link-dialog h2 { margin: 0; font-size: 21px; }
+.link-dialog-header button { width: 40px; height: 40px; border: 1px solid var(--rule); background: transparent; color: inherit; font-size: 22px; }
+.link-dialog label { display: block; margin-top: 16px; font-size: 13px; }
+.link-dialog label span { margin-left: 6px; color: var(--muted); font-size: 11px; }
+.link-dialog input { display: block; width: 100%; min-height: 45px; margin-top: 6px; padding: 8px 10px; border: 1px solid var(--rule); border-radius: 0; background: var(--canvas); color: var(--ink); font-size: 16px; }
+.link-dialog #link-form-error { color: #ce674c; font-size: 13px; }
+.link-dialog .link-submit { width: 100%; min-height: 46px; margin-top: 24px; border: 0; background: #c57b56; color: #142925; font-weight: 650; }
+
+@media (max-width: 1100px) {
+  .workspace06 .desk-grid { grid-template-columns: minmax(0,1.15fr) minmax(290px,.85fr); grid-template-areas: 'tasks calendar' 'favorites favorites' 'notes notes' 'ad ad'; }
+  .workspace06 .desk-favorites { padding: 25px 0; border-bottom: 1px solid var(--desk-line); }
+  .workspace06 .link-grid { grid-template-columns: repeat(6,minmax(0,1fr)); gap: 12px; }
+  .workspace06 .favorites-hint { padding-top: 14px; }
+  .workspace06 .desk-ad { flex-direction: row; align-items: end; min-height: 205px; margin-left: 0; }
+  .workspace06 .desk-ad > a { margin-left: auto; }
+  .workspace06 .desk-ad-graphic { top: -40%; right: 14%; width: min(38%,400px); }
+}
+@media (max-width: 650px) {
+  .workspace06 .desk { padding: 0 20px 54px; }
+  .workspace06 .desk-heading { align-items: end; min-height: 131px; padding: 23px 0 25px; }
+  .workspace06 .desk-heading h2 { font-size: clamp(32px,8vw,44px); }
+  .workspace06 .desk-heading-right { flex-direction: column; align-items: end; gap: 4px; font-size: 11px; }
+  .workspace06 .desk-heading-right a { padding: 2px 0; }
+  .workspace06 .desk-heading-right a > span:last-child { padding: 2px 0; }
+  .workspace06 .desk-heading-right a > span:last-child span { margin-left: 5px; }
+  .workspace06 .desk-scene-thumb { display: none; }
+  .workspace06 .desk-grid { grid-template-columns: minmax(0,1fr); grid-template-areas: 'tasks' 'calendar' 'favorites' 'notes' 'ad'; }
+  .workspace06 .desk-tasks { min-height: 0; padding: 23px 0 28px; border-right: 0; }
+  .workspace06 .desk-calendar { min-height: 0; padding: 25px 23px 28px; }
+  .workspace06 .calendar-grid button, .workspace06 .calendar-grid span { height: 40px; min-height: 40px; }
+  .workspace06 .desk-favorites { padding: 25px 0 27px; }
+  .workspace06 .link-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 0 15px; }
+  .workspace06 .desk-notes { grid-template-columns: 1fr; gap: 18px; padding: 24px 20px; }
+  .workspace06 .notes-side { flex-direction: row; gap: 15px; }
+  .workspace06 .notes-actions { align-items: end; }
+  .workspace06 .desk-ad { min-height: 225px; padding: 24px; flex-direction: column; align-items: flex-start; }
+  .workspace06 .desk-ad-graphic { top: -12%; right: -9%; width: 65%; }
+  .workspace06 .desk-ad p { max-width: 230px; }
+  .workspace06 .desk-ad > a { margin-left: 0; }
+  .workspace06 .desk-ad > a span { margin-left: 8px; }
+}
+@media (max-width: 370px) {
+  .workspace06 .desk-heading-right time { display: none; }
+  .workspace06 .desk-ad { flex-wrap: wrap; }
+  .workspace06 .desk-ad > a { margin-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .workspace06 *, .workspace06 *::before, .workspace06 *::after { animation: none !important; transition: none !important; }
+  .workspace06 .desk::before { transform: none; }
+}

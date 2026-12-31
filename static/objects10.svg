@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#faffff"/><stop offset=".23" stop-color="#9eafb5"/><stop offset=".49" stop-color="#eaf1e9"/><stop offset=".73" stop-color="#768d99"/><stop offset="1" stop-color="#253d4d"/></linearGradient>
+    <linearGradient id="metal-side" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#536c79"/><stop offset="1" stop-color="#142b3c"/></linearGradient>
+    <linearGradient id="metal-light" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset=".42" stop-color="#dbe4de"/><stop offset="1" stop-color="#7f9399"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff19a"/><stop offset=".26" stop-color="#efcf4e"/><stop offset=".63" stop-color="#b68e17"/><stop offset="1" stop-color="#675a20"/></linearGradient>
+    <linearGradient id="dark-gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#947820"/><stop offset="1" stop-color="#3e3e2d"/></linearGradient>
+    <symbol id="task-object" viewBox="0 0 240 150">
+      <ellipse cx="123" cy="131" rx="79" ry="10" fill="#06131e" opacity=".28"/>
+      <path d="M27 101 104 57l108 30-77 45z" fill="url(#metal-side)"/>
+      <path d="M27 101v12l108 31v-12z" fill="#172e3d"/><path d="m135 132 77-45v12l-77 45z" fill="#314c5b"/>
+      <path d="m38 85 73-42 93 26-73 42z" fill="url(#metal)"/><path d="M38 85v12l93 26v-12z" fill="#455f6b"/><path d="m131 111 73-42v12l-73 42z" fill="#1a3545"/>
+      <path d="m53 66 67-38 72 20-67 39z" fill="url(#gold)"/><path d="M53 66v12l72 20V87z" fill="#9e7f18"/><path d="m125 87 67-39v12l-67 38z" fill="url(#dark-gold)"/>
+      <path d="m64 62 55-31 58 16-54 31z" fill="#f8df67" opacity=".32"/><path d="m62 64 57-32 8 2-57 33z" fill="#fff7bc" opacity=".8"/>
+    </symbol>
+    <symbol id="note-object" viewBox="0 0 240 150">
+      <ellipse cx="120" cy="132" rx="79" ry="9" fill="#06131e" opacity=".28"/>
+      <path d="m25 88 83-48 108 31-84 50z" fill="url(#metal-side)"/><path d="M25 88v12l107 31v-10z" fill="#344f5d"/><path d="m132 121 84-50v10l-84 50z" fill="#132d3f"/>
+      <path d="m41 76 82-47 82 23-82 48z" fill="url(#metal-light)"/><path d="m41 76 82 24v11L41 87z" fill="#718995"/><path d="m123 100 82-48v11l-82 48z" fill="#304c5a"/>
+      <path d="m103 40 21-12 81 24-22 12z" fill="url(#gold)"/><path d="m183 64 22-12v11l-22 12z" fill="#8f721d"/>
+      <path d="m54 72 68-39 9 3-68 39z" fill="#fff" opacity=".65"/><path d="m148 88 40-23v7l-40 23z" fill="#f5d455"/>
+    </symbol>
+    <symbol id="calendar-object" viewBox="0 0 240 150">
+      <ellipse cx="125" cy="132" rx="78" ry="9" fill="#06131e" opacity=".28"/>
+      <path d="M29 98 107 53l103 30-77 46z" fill="url(#metal)"/><path d="M29 98v13l104 29v-11z" fill="#334d5b"/><path d="m133 129 77-46v12l-77 45z" fill="#183342"/>
+      <path d="m47 78 34-19 31 9-34 19z" fill="url(#metal-light)"/><path d="M47 78v13l31 9V87z" fill="#6d8590"/><path d="m78 87 34-19v13l-34 19z" fill="#284553"/>
+      <path d="m91 65 34-20 31 9-34 20z" fill="url(#gold)"/><path d="M91 65v22l31 9V74z" fill="#a8861e"/><path d="m122 74 34-20v22l-34 20z" fill="#645821"/>
+      <path d="m135 61 34-20 31 9-34 20z" fill="url(#metal-light)"/><path d="M135 61v23l31 9V70z" fill="#718994"/><path d="m166 70 34-20v23l-34 20z" fill="#294655"/>
+      <path d="m138 60 30-17 8 2-30 18z" fill="#fff" opacity=".7"/>
+    </symbol>
+  </defs>
+</svg>

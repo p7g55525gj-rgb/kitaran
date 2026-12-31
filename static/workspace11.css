@@ -1,0 +1,44 @@
+/* Only the workspace below the user's fixed first view is adjusted. */
+.workspace07 .feature-deck10 { position: relative; isolation: isolate; }
+.workspace07 .feature-deck10::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: 155px;
+  left: 28%;
+  width: 58%;
+  height: 320px;
+  background: url('cyber-dust11.webp') center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+/* The old sparse, glowing points are replaced by the same very fine dust. */
+.workspace07 .tasks07::after { display: none; }
+.workspace07 .terrain07::before {
+  background: url('cyber-dust11.webp') center / 100% 100% no-repeat;
+  clip-path: none;
+  opacity: .7;
+}
+.workspace07 .advert-copy07::after { background: url('cyber-dust11.webp') center / 100% 100% no-repeat; opacity: .7; }
+.workspace07 .slide-index10 svg { width: min(38%, 230px); filter: none; }
+
+/* Fade the photograph into the same surface as the copy, with no jagged crop. */
+body.dark .workspace07 .advert07 { background: linear-gradient(130deg,#10243a 0%,#1a3449 100%); }
+body:not(.dark) .workspace07 .advert07 { background: linear-gradient(130deg,#f7f9f6 0%,#e2e9e9 100%); }
+.workspace07 .advert-image07, .workspace07 .advert-copy07 { background: transparent; }
+.workspace07 .advert-image07 img {
+  width: calc(100% + 70px);
+  clip-path: none;
+  -webkit-mask-image: linear-gradient(to right,#000 0%,#000 68%,transparent 100%);
+  mask-image: linear-gradient(to right,#000 0%,#000 68%,transparent 100%);
+}
+.workspace07 .advert-image07 span { top: 18px; bottom: auto; }
+
+@media (max-width: 700px) {
+  .workspace07 .feature-deck10::before { top: 145px; left: 16%; width: 110%; height: 215px; }
+  .workspace07 .slide-index10 svg { width: min(40%, 160px); }
+  .workspace07 .advert-image07 img {
+    width: 100%;
+    -webkit-mask-image: linear-gradient(to bottom,#000 0%,#000 70%,transparent 100%);
+    mask-image: linear-gradient(to bottom,#000 0%,#000 70%,transparent 100%);
+  }
+}

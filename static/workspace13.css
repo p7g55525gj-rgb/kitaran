@@ -1,0 +1,55 @@
+/* Three different glass sculptures and a more vertical lime/cyan mist. */
+.workspace07 .feature-deck10::before {
+  top: 75px;
+  left: 24%;
+  width: 55%;
+  height: 530px;
+  background-image: url('cyber-mist13.webp');
+  opacity: .95;
+}
+.workspace07 .notes07 .glass-object12 { transform: rotate(-5deg); }
+.workspace07 .notes07:hover .glass-object12 { transform: translateY(-5px) rotate(-8deg); }
+.workspace07 .calendar-column07 .glass-object12 { top: -20%; right: 4%; width: min(25%, 135px); transform: rotate(5deg); }
+.workspace07 .calendar-column07:hover .glass-object12 { transform: translateY(-5px) rotate(2deg); }
+
+/* The lock pauses automatic movement, while manual navigation stays usable. */
+.workspace07 .rail-lock13 { display: flex; align-items: center; gap: 8px; }
+.workspace07 .rail-lock13 > span { font-size: 13px; font-weight: 700; white-space: nowrap; }
+.workspace07 .rail-lock13 button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-width: 105px; min-height: 48px; padding: 0 12px; border: 0; background: #f5f7f3; color: #10243b; font: inherit; font-size: 13px; font-weight: 700; white-space: nowrap; cursor: pointer; }
+.workspace07 .rail-lock13 button.is-locked13 { background: #dce8e1; }
+body:not(.dark) .workspace07 .rail-lock13 button { background: #183247; color: #f8faf7; }
+.workspace07 .rail-lock13 button svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; }
+.workspace07 .rail-lock13 button:hover { background: #f0cf4e; color: #10243b; }
+
+/* Keep the ad example; give the sponsor's name more prominence. */
+.workspace07 .advert-copy07 { justify-content: flex-start; padding-top: clamp(24px,2.6vw,42px); padding-bottom: 32px; }
+.workspace07 .advert-meta07 { margin-bottom: clamp(8px,1vw,18px); padding: 0; }
+.workspace07 .advert-copy07 h2 { margin: 0 0 8px; font-size: 18px; }
+.workspace07 .advert-copy07 strong { font-size: clamp(52px,5.5vw,92px); line-height: .98; }
+.workspace07 .advert-copy07 p { margin: 16px 0 20px; }
+
+@media (max-width: 700px) {
+  .workspace07 .feature-deck10::before { top: 115px; left: 2%; width: 95%; height: 410px; }
+  .workspace07 .rail-head10 { align-items: start; flex-direction: column; gap: 18px; }
+  .workspace07 .rail-controls10 { width: 100%; gap: 6px; }
+  .workspace07 .rail-lock13 { margin-right: auto; gap: 6px; }
+  .workspace07 .rail-lock13 > span { font-size: 12px; }
+  .workspace07 .rail-lock13 button { min-width: 92px; min-height: 42px; padding: 0 7px; font-size: 12px; }
+  .workspace07 .rail-count10 { min-width: 58px; padding-right: 0; font-size: 23px; }
+  .workspace07 .calendar-column07 .glass-object12 { top: -15%; right: 5%; width: min(26%, 92px); }
+  .workspace07 .advert-copy07 { padding: 24px 20px 42px; }
+  .workspace07 .advert-copy07 strong { font-size: clamp(42px,11vw,60px); }
+}
+@media (max-width: 360px) {
+  .workspace07 .rail-controls10 { gap: 4px; }
+  .workspace07 .rail-lock13 { gap: 4px; }
+  .workspace07 .rail-lock13 > span { font-size: 11px; }
+  .workspace07 .rail-lock13 button { min-width: 84px; padding: 0 4px; font-size: 11px; }
+  .workspace07 .rail-lock13 button svg { width: 16px; height: 16px; }
+  .workspace07 .rail-count10 { min-width: 46px; font-size: 20px; }
+  .workspace07 .rail-arrow10 { flex: 0 0 40px; width: 40px; height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .workspace07 .notes07:hover .glass-object12 { transform: rotate(-5deg); }
+  .workspace07 .calendar-column07:hover .glass-object12 { transform: rotate(5deg); }
+}

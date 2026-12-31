@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+  <defs>
+    <linearGradient id="gold-light" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff4a8"/><stop offset=".45" stop-color="#f0d04f"/><stop offset="1" stop-color="#bc951c"/></linearGradient>
+    <linearGradient id="gold-shadow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d6b22b"/><stop offset="1" stop-color="#715d1b"/></linearGradient>
+    <linearGradient id="silver-light" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbfffa"/><stop offset=".48" stop-color="#c3d0cb"/><stop offset="1" stop-color="#788e96"/></linearGradient>
+    <linearGradient id="silver-shadow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a0b4b9"/><stop offset="1" stop-color="#345160"/></linearGradient>
+    <symbol id="task-object" viewBox="0 0 240 150">
+      <path d="M116 9 54 65l67 76 67-71z" fill="url(#gold-shadow)"/>
+      <path d="M116 9 54 65l70 9z" fill="url(#gold-light)"/>
+      <path d="m116 9 72 61-64 4z" fill="#d6b32e"/>
+      <path d="m54 65 67 76 3-67z" fill="#bb971f"/>
+      <path d="m124 74 64-4-67 71z" fill="#79621d"/>
+    </symbol>
+    <symbol id="note-object" viewBox="0 0 240 150">
+      <path d="M119 9 53 70l69 71 67-72z" fill="url(#silver-shadow)"/>
+      <path d="M119 9 53 70l70 2z" fill="url(#silver-light)"/>
+      <path d="m119 9 70 60-66 3z" fill="#b3c3bf"/>
+      <path d="m53 70 69 71 1-69z" fill="#849ba0"/>
+      <path d="m123 72 66-3-67 72z" fill="#526e79"/>
+    </symbol>
+    <symbol id="calendar-object" viewBox="0 0 240 150">
+      <path d="M119 8 52 69l68 73 69-73z" fill="url(#gold-shadow)"/>
+      <path d="M119 8 52 69l68 3z" fill="url(#silver-light)"/>
+      <path d="m119 8 70 61-69 3z" fill="url(#gold-light)"/>
+      <path d="m52 69 68 73V72z" fill="url(#silver-shadow)"/>
+      <path d="m120 72 69-3-69 73z" fill="#92761d"/>
+    </symbol>
+  </defs>
+</svg>

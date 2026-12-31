@@ -1,0 +1,22 @@
+/* Align the bottoms of the two English headlines, without moving the Japanese design. */
+html[lang="en"] .native-title > span { top: 51.85%; }
+
+/* On narrow screens, keep the pair on one baseline and scale their type to fit. */
+@media (max-width: 900px) {
+  html[lang="en"] .native-title {
+    left: 25px; top: auto; bottom: 300px; width: calc(50% - 20px); line-height: 1;
+  }
+  html[lang="en"] .native-title > span {
+    display: block; font-size: clamp(19px, 6.1vw, 55px); line-height: 1.12;
+  }
+  html[lang="en"] .native-english-mobile {
+    /* Capitals have no descenders; compensate for their visible ink edge. */
+    left: 54%; top: auto; bottom: calc(300px - clamp(3px, 1.05vw, 7px));
+  }
+  html[lang="en"] .native-english-mobile strong {
+    font-size: clamp(18px, 5.8vw, 38px);
+  }
+  html[lang="en"] .native-english-mobile > span {
+    position: absolute; top: 100%; left: 0; margin-top: 10px; white-space: nowrap;
+  }
+}

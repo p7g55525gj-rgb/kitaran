@@ -1,94 +1,156 @@
 <!doctype html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kitaran — your gentle daily space</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="static/style.css" />
-  <link rel="stylesheet" href="static/overrides.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kitaran</title>
+  <link rel="stylesheet" href="static/study04.css">
+  <link rel="stylesheet" href="static/native05.css">
+  <link rel="stylesheet" href="static/workspace07.css">
+  <link rel="stylesheet" href="static/workspace08.css">
+  <link rel="stylesheet" href="static/workspace09.css">
+  <link rel="stylesheet" href="static/workspace10.css">
+  <link rel="stylesheet" href="static/workspace11.css">
+  <link rel="stylesheet" href="static/workspace12.css">
+  <link rel="stylesheet" href="static/workspace13.css">
+  <link rel="stylesheet" href="static/workspace14.css">
+  <link rel="stylesheet" href="static/workspace15.css">
+  <link rel="stylesheet" href="static/workspace16.css">
+  <link rel="stylesheet" href="static/workspace17.css">
+  <link rel="stylesheet" href="static/workspace19.css">
+  <link rel="stylesheet" href="static/workspace20.css">
+  <link rel="stylesheet" href="static/workspace21.css">
+  <link rel="stylesheet" href="static/workspace22.css">
+  <link rel="stylesheet" href="oran-web.css">
 </head>
 <body>
-  <div class="loading" id="loading"><span class="leaf">❧</span><strong>Kitaran</strong></div>
-  <div class="page-shell">
-    <header class="topbar reference-header">
-      <a class="reference-brand" href="#top" aria-label="Kitaran ホーム">kitaran</a>
-      <p class="reference-tagline">Your Web Our Future</p>
-      <section class="impact-inline impact-hero" aria-label="ペットボトル削減メーター">
-        <button id="impact-history-button" class="impact-history-button" type="button">これまでの削減本数を見る</button>
-        <div class="impact-current">表示例 … <strong id="impact-bottles">23</strong><span>本</span></div>
-        <div class="impact-progress-row"><div class="progress" id="impact-progress" data-tooltip="あと12分" aria-label="ペットボトル1本分まであと12分"><span></span></div></div>
-        <div class="impact-footer"><span>ペットボトル削減メーター</span><i></i><b>1本分まであと<strong id="impact-remaining">46</strong>%</b></div>
-      </section>
-      <button class="icon-button settings-button" id="settings-button" aria-label="設定を開く">⚙︎</button>
+  <div class="shell" id="top">
+    <div class="hero-scroll15">
+    <header class="native-stage" aria-label="Kitaran ホーム">
+      <div class="native-photo" aria-hidden="true"><img id="scene-photo" src="static/images/malaysia-school-pexels-17263722.jpg" alt=""><div class="native-shade"></div></div>
+      <svg class="native-texture" viewBox="0 0 1440 766.04" aria-hidden="true"><defs><pattern id="native-dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".7" fill="#f1d4a7" opacity=".45"/></pattern><clipPath id="native-photo-clip"><rect x="20.14" y="139.97" width="1440" height="590"/></clipPath></defs><rect x="710.14" y="139.97" width="750" height="590" fill="url(#native-dots)" opacity=".35" clip-path="url(#native-photo-clip)"/></svg>
+      <img class="native-header-frame" src="static/user-header-frame15.svg" alt="">
+      <img class="native-header-labels" src="static/user-header-labels.svg" alt="" aria-hidden="true">
+      <a class="native-brand" href="#top" aria-label="Kitaran ホーム">kitaran<span>.</span></a>
+      <div class="native-active-label">Active<br>Time</div><div class="native-active-value">12.4<span>h</span></div>
+      <div class="native-community-label">Community<br>This Month</div><div class="native-community-value"><span>32.00</span><small>trees</small></div>
+      <div class="native-impact" aria-label="今月の植林貢献の表示例、1.4本"><span>Your Monthly Impact</span><strong>1.4</strong><b>trees</b></div>
+      <button class="native-settings" id="settings-button" type="button" aria-label="設定を開く"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3h5l.5 2.1 1.8.8 1.9-1.1 2.5 4.3-1.7 1.5v2l1.7 1.5-2.5 4.3-1.9-1.1-1.8.8-.5 2.1h-5L9 19.1l-1.8-.8-1.9 1.1-2.5-4.3 1.7-1.5v-2L2.8 9.1l2.5-4.3 1.9 1.1L9 5.1z"/><circle cx="12" cy="11.6" r="2.6"/></svg></button>
+      <button class="native-history" id="impact-history-button" type="button" aria-label="環境貢献の履歴を見る"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6v5h5M5.4 10a8 8 0 1 1 3.5 8.8M12 7v5l3-2"/></svg><span>View Impact<br>History</span></button>
+      <span class="native-date" id="current-date">日付を読み込み中</span><span class="native-location">MALAYSIA</span><time class="native-clock" id="current-time">--:--</time><span class="native-weather" id="weather"><span>天気　—</span><small>Kuala Lumpur</small></span>
+      <form class="native-search" id="search-form" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5"/></svg><input type="search" id="search-input" placeholder="検索、またはURLを入力" aria-label="検索ワード"><label class="native-engine"><span class="visually-hidden">検索エンジン</span><select id="engine"><option value="google">Google</option><option value="bing">Bing</option><option value="yahoo">Yahoo</option></select></label><button type="submit">検索</button></form>
+      <h1 class="native-title"><span>今日は、<br>どんな一日にする？</span><img src="static/user-title.svg" alt="" aria-hidden="true"></h1>
+      <svg class="native-type" viewBox="0 0 1440 766.04" aria-hidden="true"><g class="native-english-lines15"><text transform="translate(920.29 529.66) scale(.98 1)" font-family="Arial,sans-serif" font-size="70.8" font-weight="700" fill="#e7efeb">THE WATER</text><text transform="translate(920.29 602.9) scale(.98 1)" font-family="Arial,sans-serif" font-size="70.8" font-weight="700" fill="#e7efeb">BETWEEN US</text></g><text transform="translate(923.7 641.96) scale(.98 1)" font-family="Arial,'Hiragino Kaku Gothic ProN',sans-serif" font-size="24.41" fill="#e7efeb"><tspan x="0">01 / </tspan><tspan x="47.5">景色の記録</tspan></text></svg>
+      <div class="native-english-mobile"><strong>THE WATER<br>BETWEEN US</strong><span>01 / 景色の記録</span></div>
+      <div class="native-scene"><button id="sound-button" type="button">海の音　<b>OFF</b></button><label><span class="visually-hidden">音量</span><input id="volume" type="range" min="0" max="100" value="25"></label></div>
+      <p class="native-sample">貢献度の数値は表示例です</p><span class="visually-hidden" id="scene-location">Malaysia</span>
     </header>
+    </div>
 
-    <main id="top">
-      <section class="hero reference-hero">
-        <h1>今日は、どんな一日にする？</h1>
-        <form class="search" id="search-form">
-          <span class="search-icon" aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="検索して、世界をひらく" aria-label="検索" />
-          <select id="engine" aria-label="検索エンジン"><option value="google">Google</option><option value="bing">Bing</option><option value="yahoo">Yahoo</option></select>
-          <button type="submit">検索</button>
-        </form>
-        <div class="info-row"><div class="daily-info"><time id="current-time">--:--</time><span class="line"></span><span id="current-date">読み込み中</span><span class="line"></span><span id="weather">☀︎&nbsp; 29°C　Kuala Lumpur</span></div></div>
+    <main class="workspace07">
+      <section class="launcher07 links-card" aria-labelledby="links-title">
+        <div class="launcher-header07"><div class="launcher-heading07"><span class="section-number07" aria-hidden="true">01</span><h2 id="links-title">お気に入り</h2></div><button class="quiet07" id="edit-links" type="button"><span data-k-icon="edit"></span><span>編集</span></button></div>
+        <div class="link-grid launcher-track07" id="link-grid"></div>
+        <p class="launcher-help07 visually-hidden"><span class="scroll-cue07">横にスクロールできます。 </span>ドラッグ、または編集画面の矢印で並び替え</p>
       </section>
 
-      <section class="dashboard">
-        <article class="card todo-card">
-          <div class="card-heading"><div><p class="eyebrow">TODAY</p><h2>ToDo</h2></div><span class="count" id="todo-count">0 / 0</span></div>
-          <ul class="todo-list" id="todo-list"></ul>
-          <form class="add-todo" id="todo-form"><input id="todo-input" aria-label="新しいToDo" placeholder="やることを追加" maxlength="80" /><button aria-label="ToDoを追加">＋</button></form>
-        </article>
+      <section class="feature-deck10" aria-label="機能">
+        <div class="rail-head10">
+          <div class="rail-title10"><span class="rail-marker10" aria-hidden="true"></span><strong>機能</strong></div>
+          <div class="rail-controls10">
+            <div class="rail-lock13"><span id="rail-mode-status13" aria-live="polite">自動</span><button id="rail-mode-button13" type="button" aria-label="自動スライドをロック" aria-controls="feature-track10"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10h12v10H6z"/><path id="rail-shackle13" d="M8 10V7a4 4 0 0 1 7.7-1.5"/></svg><span id="rail-mode-label13">ロック</span></button></div>
+            <span class="rail-count10" id="rail-count10" aria-live="polite">01 <small>/ 03</small></span>
+            <button type="button" class="rail-arrow10" id="rail-prev10" aria-label="前の機能へ移動" title="前の機能へ移動" aria-controls="feature-track10"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+            <button type="button" class="rail-arrow10" id="rail-next10" aria-label="次の機能へ移動" title="次の機能へ移動" aria-controls="feature-track10"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+          </div>
+        </div>
+      <div class="workspace-grid07" id="feature-track10" tabindex="0" role="region" aria-roledescription="カルーセル" aria-label="機能一覧。左右の矢印キーで切り替え">
+          <section class="tasks07 todo feature-slide10" data-feature-name="To Do" aria-labelledby="todo-title">
+            <div class="slide-index10" aria-hidden="true"><span>No.</span><b>01</b><img class="glass-object12" src="static/images/glass-crystal13-web.webp" alt="" decoding="async"></div>
+            <header class="section-head07"><div><span class="section-number07" aria-hidden="true">02</span><span class="section-icon07" data-k-icon="todo"></span><h2 id="todo-title">To Do</h2></div><p><span id="todo-count">0 / 0</span><span> 完了</span></p></header>
+            <ol class="todo-list" id="todo-list"></ol>
+            <form class="add-todo" id="todo-form"><label class="visually-hidden" for="todo-input">新しいTo Do</label><input id="todo-input" maxlength="80" placeholder="To Doを追加"><button class="icon-button07" type="submit" aria-label="To Doを追加" data-k-icon="add"></button></form>
+          </section>
 
-        <article class="card memo-card">
-          <div class="card-heading"><div><p class="eyebrow">A LITTLE SPACE</p><h2>メモ</h2></div><div class="memo-actions"><span class="saved" id="memo-status">自動保存</span><button class="text-button" id="memo-history-button">履歴</button></div></div>
-          <input class="memo-title" id="memo-title" type="text" maxlength="60" placeholder="メモのタイトル" aria-label="メモのタイトル" />
-          <textarea id="memo" placeholder="ふと思ったこと、忘れたくないこと。"></textarea>
-          <button class="memo-save-button" id="memo-save-button" type="button">このメモを残す</button>
-          <div class="memo-history" id="memo-history" hidden><p class="history-empty" id="history-empty">まだ保存したメモはありません。</p><ul id="memo-history-list"></ul></div>
-        </article>
-
-        <article class="card calendar-card">
-          <div class="card-heading"><div><p class="eyebrow" id="calendar-month"></p><h2>カレンダー</h2></div><button class="text-button" id="today-button">今日</button></div>
-          <div class="weekdays"><span>月</span><span>火</span><span>水</span><span>木</span><span>金</span><span>土</span><span>日</span></div>
-          <div class="calendar-grid" id="calendar-grid"></div>
-          <p class="calendar-note"><i></i> 今日の予定を、ひとつ大切に。</p>
-        </article>
-
-        <article class="card links-card">
-          <div class="card-heading"><div><p class="eyebrow">YOUR SHORTCUTS</p><h2>お気に入り</h2></div><button class="text-button" id="edit-links">編集</button></div>
-          <div class="link-grid" id="link-grid"></div>
-          <p class="hint">ドラッグで並び替え · 編集で名前やURLを変更</p>
-        </article>
-
-        <article class="card nature-card">
-          <div class="nature-overlay"><p class="eyebrow">TODAY'S MALAYSIA</p><h2>静かな海辺の<br />午後</h2><p id="scene-location">Langkawi, Malaysia</p><button class="sound-button" id="sound-button"><span>◖</span> 海の音 <b>OFF</b></button></div>
-          <label class="volume"><span class="volume-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10H4Z" /></svg></span><input id="volume" type="range" min="0" max="100" value="25" aria-label="音量" /><span class="volume-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10H4Z" /><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12" /></svg></span></label>
-        </article>
-
-        <article class="card feature-card">
-          <div><p class="eyebrow">TODAY'S MALAYSIA</p><h2>今日の企業</h2></div><div class="feature-content"><div class="coffee-mark">☕</div><div><h2>○○ Coffee</h2><p>環境に配慮した紙カップを採用。毎日の一杯から、やさしい循環を育てています。</p></div></div><a href="#" id="company-link">企業の取り組みを見る <span>→</span></a>
-        </article>
+          <section class="notes07 memo feature-slide10" data-feature-name="メモ" aria-labelledby="memo-heading">
+            <div class="slide-index10" aria-hidden="true"><span>No.</span><b>02</b><img class="glass-object12" src="static/images/glass-loop16-web.webp" alt="" decoding="async"></div>
+            <header class="section-head07"><div><span class="section-number07" aria-hidden="true">03</span><span class="section-icon07" data-k-icon="note"></span><h2 id="memo-heading">メモ</h2></div><div class="note-status07"><span id="memo-status" role="status">自動保存</span><button class="quiet07" id="memo-history-button" type="button"><span data-k-icon="history"></span><span>履歴</span></button></div></header>
+            <div class="note-sheet09">
+              <input class="memo-title" id="memo-title" type="text" maxlength="60" placeholder="タイトル" aria-label="メモのタイトル"><textarea id="memo" placeholder="ここに書き留める" aria-label="メモの内容"></textarea>
+              <div class="note-bottom07"><span>入力内容はこのブラウザに保存されます</span><button class="quiet07" id="memo-save-button" type="button"><span>このメモを残す</span><span data-k-icon="external"></span></button></div>
+              <div class="memo-history" id="memo-history" hidden><p id="history-empty">まだ保存したメモはありません。</p><ul id="memo-history-list"></ul></div>
+            </div>
+          </section>
+        <aside class="calendar-column07 feature-slide10" data-feature-name="カレンダー" aria-labelledby="calendar-heading">
+          <div class="slide-index10" aria-hidden="true"><span>No.</span><b>03</b><img class="glass-object12" src="static/images/glass-branch13-web.webp" alt="" decoding="async"></div>
+          <section class="calendar07 calendar">
+            <header class="section-head07"><div><span class="section-number07" aria-hidden="true">04</span><span class="section-icon07" data-k-icon="calendar"></span><h2 id="calendar-heading">カレンダー</h2></div><button class="quiet07" id="today-button" type="button">今日に戻る</button></header>
+            <div class="calendar-display07"><strong id="calendar-day" aria-hidden="true">—</strong><div><p id="calendar-month" aria-live="polite"></p><p id="calendar-selection" aria-live="polite"></p><span>選択中</span></div></div>
+            <div class="calendar-nav19"><button id="calendar-prev19" type="button" aria-label="前の月" title="前の月"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg></button><button id="calendar-next19" type="button" aria-label="次の月" title="次の月"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div>
+            <div class="weekdays" aria-hidden="true"><span>月</span><span>火</span><span>水</span><span>木</span><span>金</span><span>土</span><span>日</span></div><div class="calendar-grid" id="calendar-grid" aria-label="日付を選択"></div>
+            <section class="calendar-plans19" aria-labelledby="calendar-plans-title19">
+              <header class="calendar-plans-head19"><h3 id="calendar-plans-title19">予定</h3><span id="calendar-plan-date19"></span></header>
+              <ul id="calendar-plan-list19"></ul><p id="calendar-plan-empty19">この日の予定はまだありません。</p>
+              <form id="calendar-plan-form19"><label class="visually-hidden" for="calendar-plan-input19">短い予定</label><input id="calendar-plan-input19" type="text" maxlength="80" required placeholder="予定を入力" autocomplete="off"><button id="calendar-plan-add19" type="submit">追加</button></form>
+              <p id="calendar-plan-status19" role="status" aria-live="polite"></p>
+            </section>
+          </section>
+          <figure class="terrain07"><svg class="terrain-particles08" viewBox="0 0 640 360" aria-hidden="true" focusable="false"><g fill="currentColor"><circle cx="22" cy="85" r="3"/><circle cx="47" cy="113" r="2"/><circle cx="75" cy="68" r="1.7"/><circle cx="92" cy="98" r="2.8"/><circle cx="129" cy="42" r="1.8"/><circle cx="156" cy="72" r="2"/><circle cx="194" cy="30" r="3"/><circle cx="229" cy="56" r="1.6"/><circle cx="265" cy="22" r="2.4"/><circle cx="304" cy="55" r="1.7"/><circle cx="345" cy="30" r="2.5"/><circle cx="388" cy="58" r="1.6"/><circle cx="431" cy="38" r="2.5"/><circle cx="473" cy="76" r="1.9"/><circle cx="511" cy="54" r="2.9"/><circle cx="550" cy="92" r="2"/><circle cx="591" cy="77" r="2.5"/><circle cx="619" cy="123" r="1.7"/><circle cx="605" cy="247" r="2.5"/><circle cx="576" cy="281" r="1.8"/><circle cx="535" cy="306" r="2.6"/><circle cx="485" cy="294" r="1.8"/><circle cx="441" cy="323" r="2.5"/><circle cx="395" cy="311" r="1.6"/><circle cx="351" cy="338" r="2.3"/><circle cx="298" cy="321" r="1.7"/><circle cx="256" cy="340" r="2.8"/><circle cx="204" cy="314" r="1.8"/><circle cx="162" cy="325" r="2.4"/><circle cx="118" cy="293" r="1.7"/><circle cx="76" cy="285" r="2.8"/><circle cx="40" cy="247" r="1.8"/></g></svg><svg class="terrain-flow07" viewBox="0 0 600 290" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor"><path d="M3 231C96 242 125 182 214 190S337 251 414 212 518 131 599 142"/><path d="M4 216C91 226 127 167 214 176S337 235 410 196 520 116 598 127"/><path d="M5 201C89 211 130 152 214 161S339 219 407 180 523 101 597 112"/><path d="M6 186C86 195 133 137 214 146S340 203 404 164 526 86 596 97"/><path d="M7 171C83 180 136 122 214 131S342 187 401 148 529 71 595 82"/><path d="M8 156C80 164 139 107 214 116S343 171 398 132 532 56 594 67"/><path class="flow-accent07" d="M0 249C101 260 125 198 214 207S337 268 418 228 518 146 600 157"/></g></svg><picture><source srcset="static/images/tropical-estuary.webp" type="image/webp"><img src="static/images/tropical-estuary.png" alt="" loading="lazy"></picture><figcaption>マングローブの水辺から着想した抽象表現</figcaption></figure>
+        </aside>
+      </div>
       </section>
+
+      <div class="particle-bridge21" aria-hidden="true"><div class="particle-field21"><div class="particle-motion22"><span class="particle-wisp21 particle-wisp-a21"></span><span class="particle-wisp21 particle-wisp-b21"></span><span class="particle-wisp21 particle-wisp-c22"></span><span class="particle-wisp21 particle-wisp-d22"></span></div></div></div>
+      <article class="advert07 feature-card" aria-labelledby="company-title"><div class="advert-image07"><picture><source srcset="static/images/coffee-example.webp" type="image/webp"><img src="static/images/coffee-example.png" alt="" loading="lazy"></picture><span>画像は掲載イメージです</span></div><div class="advert-copy07"><div class="advert-meta07"><span class="section-number07" aria-hidden="true">05</span><span class="ad-label">広告掲載例</span></div><h2 id="company-title">今日の企業</h2><strong>○○ Coffee</strong><p>環境への取り組みを紹介するスペースです。</p><a class="quiet07" id="company-link" href="company-example.html"><span>詳しく見る</span><span data-k-icon="right"></span></a></div></article>
     </main>
-    <footer><span>© Kitaran</span><a href="#">利用規約</a><a href="#">プライバシー</a><a href="#">お問い合わせ</a><a href="#">運営情報</a></footer>
+    <footer><a class="footer-brand" href="#top">kitaran<span>.</span></a><div><a href="#">利用規約</a><a href="#">プライバシーポリシー</a><a href="#">お問い合わせ</a><a href="#">運営情報</a></div><span>© Kitaran</span></footer>
   </div>
-
-  <aside class="settings" id="settings" aria-label="設定" aria-hidden="true">
-    <div class="settings-head"><div><p class="eyebrow">PREFERENCES</p><h2>設定</h2></div><button class="icon-button" id="close-settings" aria-label="設定を閉じる">×</button></div>
-    <label class="setting-row">ダークモード <input id="dark-mode" type="checkbox" /><span class="switch"></span></label>
-    <label class="setting-row">海の音 <input id="setting-sound" type="checkbox" /><span class="switch"></span></label>
-    <label class="setting-row select-row">言語 <select><option>日本語</option><option>English</option></select></label>
-    <button class="setting-row plain" id="change-background">背景を変更 <span>›</span></button>
-    <button class="danger" id="clear-data">データを初期化</button>
-  </aside>
-  <section class="impact-modal" id="impact-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="impact-modal-title">
-    <div class="impact-modal-card"><button class="modal-close" id="impact-modal-close" aria-label="グラフを閉じる">×</button><p class="eyebrow">YOUR IMPACT</p><h2 id="impact-modal-title">今までの節約量</h2><p class="chart-caption">月ごとのペットボトル節約本数（表示例）</p><div class="bar-chart" id="bar-chart"></div><p class="chart-hint">棒にカーソルを重ねると詳しい本数を表示します。</p></div>
-  </section>
+  <dialog class="link-dialog" id="link-dialog" aria-labelledby="link-dialog-title"><form id="link-form"><div class="link-dialog-header"><h2 id="link-dialog-title">お気に入りを追加</h2><button id="link-cancel" class="icon-button07" type="button" aria-label="閉じる" data-k-icon="close"></button></div><label>名前<input id="link-name" maxlength="40" required autocomplete="off"></label><label>URL<input id="link-url" type="text" required inputmode="url" placeholder="https://example.com" autocomplete="url"></label><label>カスタム表示 <span>任意・従来の設定を保持</span><input id="link-icon" maxlength="4" placeholder="サイトから自動取得" autocomplete="off"></label><p id="link-form-error" role="alert" hidden></p><button class="link-submit" type="submit">保存する</button></form></dialog>
+  <aside class="settings" id="settings" aria-label="設定" aria-hidden="true"><div class="settings-head"><h2>設定</h2><button class="settings-close" id="close-settings" type="button" aria-label="設定を閉じる" data-k-icon="close"></button></div><label class="setting-row">ダークモード <input id="dark-mode" type="checkbox"><span class="switch"></span></label><label class="setting-row">海の音 <input id="setting-sound" type="checkbox"><span class="switch"></span></label><label class="setting-row">言語 <select id="language-select17"><option value="ja">日本語</option><option value="en">English</option></select></label><button class="setting-row plain" id="oran-visibility" type="button" aria-controls="mascot">オランを隠す</button><button class="setting-row plain" id="change-background" type="button">背景を変更 <span>›</span></button><button class="danger" id="clear-data" type="button">プレビューの保存データを初期化</button></aside>
+  <section class="impact-modal" id="impact-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="impact-modal-title"><div class="impact-modal-card"><button class="modal-close" id="impact-modal-close" type="button" aria-label="閉じる" data-k-icon="close"></button><h2 id="impact-modal-title">これまでの記録</h2><p class="chart-caption">植林換算の履歴は、実際のデータとの連携後に表示します。</p><div id="bar-chart" hidden></div></div></section>
   <div class="backdrop" id="backdrop"></div><div class="toast" id="toast" role="status"></div>
-  <script src="static/script.js?v=2"></script>
+  <div class="visually-hidden"><span id="impact-bottles">23</span><span id="impact-remaining">46</span><div id="impact-progress"><span></span></div></div>
+  <div class="mascot" id="mascot">
+    <div class="oran-touch-cue" aria-hidden="true"><span class="oran-touch-ping"></span></div>
+    <video class="oran-layer" id="oran-a" playsinline muted preload="auto" aria-hidden="true"></video>
+    <video class="oran-layer" id="oran-b" playsinline muted preload="auto" aria-hidden="true"></video>
+    <button class="oran-hit" id="oran-hit" type="button" aria-label="オランちゃんに触れる"></button>
+    <div class="oran-hint" id="oran-hint"><span id="oran-hint-text">クリックしてオランに触れよう</span><button class="oran-hint-close" id="oran-hint-close" type="button" aria-label="案内を閉じる" title="案内を閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+    <button class="oran-audio" id="oran-audio" type="button" aria-label="オランちゃんの音をオンにする" aria-pressed="false" title="オランちゃんの音をオンにする"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="audio-waves" d="M16 9c1.4 1.6 1.4 4.4 0 6M18 6c3 3.1 3 8.9 0 12"/><path class="audio-off" d="m16 9 5 6m0-6-5 6"/></svg></button>
+    <div class="oran-caption"><span id="oran-name">オラン</span><button class="oran-info-button" id="oran-info-button" type="button" aria-label="オランの説明を見る" title="オランの説明を見る" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6.7v6.5M12 16.7v.2"/></svg></button></div>
+    <span class="visually-hidden" id="oran-touch-status" role="status" aria-live="polite"></span>
+  </div>
+  <dialog class="oran-dialog" id="oran-info" aria-labelledby="oran-info-title" aria-describedby="oran-info-intro">
+    <div class="oran-dialog-head"><h2 id="oran-info-title">オランについて</h2><button class="oran-info-close" id="oran-info-close" type="button" aria-label="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+    <p class="oran-intro" id="oran-info-intro">オランはKitaranのマスコット。触れると、いろいろな表情や動きを見せてくれるよ。</p>
+    <div class="oran-facts">
+      <section><h3 id="oran-fact-name-title">名前の意味</h3><p id="oran-fact-name">オランウータンは、マレー語で「森の人」という意味。</p></section>
+      <section><h3 id="oran-fact-home-title">森での暮らし</h3><p id="oran-fact-home">ボルネオ島やスマトラ島の熱帯雨林に暮らし、木の上に寝床を作るよ。ボルネオ島には、マレーシアのサバ州とサラワク州があるよ。</p></section>
+      <section><h3 id="oran-fact-seeds-title">森を育てる</h3><p id="oran-fact-seeds">果実を食べて種を運び、森の植物が広がる手助けをしているよ。</p></section>
+      <section><h3 id="oran-fact-threat-title">いま、森では</h3><p id="oran-fact-threat">森林の減少や違法なペット取引などにより、野生のオランウータンの暮らしが脅かされているよ。</p></section>
+    </div>
+    <p class="oran-sources"><span id="oran-sources-label">参考</span>：<a id="oran-source-facts" href="https://www.worldwildlife.org/resources/facts/where-do-orangutans-live-and-8-other-orangutan-facts/" target="_blank" rel="noopener noreferrer">WWF オランウータンのこと</a> <a id="oran-source-borneo" href="https://www.worldwildlife.org/species/orangutan/bornean-orangutan/" target="_blank" rel="noopener noreferrer">WWF ボルネオのオランウータン</a></p>
+  </dialog>
+  <link rel="stylesheet" href="static/legacy-migration.css">
+  <script src="static/legacy-migration.js"></script>
+  <script src="static/i18n17.js"></script>
+  <script src="static/icons07.js"></script>
+  <script src="static/script.js?v=27-20261231"></script>
+  <script src="static/native05.js"></script>
+  <script src="static/workspace07.js"></script>
+  <script src="static/calendar19.js"></script>
+  <script src="static/workspace10.js"></script>
+  <script src="static/autoplay13.js"></script>
+  <script src="static/hero-motion15.js"></script>
+  <script src="static/workspace21.js"></script>
+  <script src="static/workspace22.js"></script>
+  <script src="oran-config.js"></script>
+  <script src="oran-media.js"></script>
+  <script src="oran-packed-adapter.js"></script>
+  <script src="oran-flow.js"></script>
+  <script src="oran-presentation.js"></script>
+  <script src="oran-audio.js"></script>
+  <script src="oran.js"></script>
+  <script src="oran-ui.js"></script>
 </body>
 </html>
