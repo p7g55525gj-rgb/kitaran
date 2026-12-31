@@ -50,7 +50,7 @@
 .native-scene input { appearance: none; width: 100%; height: 2px; padding: 0; border: 0; background: #e7efeb; cursor: pointer; }
 .native-scene input::-webkit-slider-thumb { appearance: none; width: 1cqw; height: 1cqw; min-width: 6px; min-height: 6px; border-radius: 50%; background: #e7efeb; }
 .native-scene input::-moz-range-thumb { width: 1cqw; height: 1cqw; min-width: 6px; min-height: 6px; border: 0; border-radius: 50%; background: #e7efeb; }
-.native-sample { position: absolute; left: 1.4%; bottom: .45%; margin: 0; color: #b4c5bf; font-size: max(9px,.62cqw); }
+.native-sample { position: absolute; left: 65.3%; top: 16.2%; bottom: auto; margin: 0; color: #e7efeb; font-size: max(10px,.66cqw); line-height: 1.2; }
 
 /* The workspace continues the image's precise rules and contrasting scale. */
 .workspace { position: relative; }
@@ -122,7 +122,7 @@
   .native-scene label { flex: 0 0 85px; }
   .native-scene input::-webkit-slider-thumb { width: 12px; height: 12px; }
   .native-scene input::-moz-range-thumb { width: 12px; height: 12px; }
-  .native-sample { left: 20px; bottom: 6px; font-size: 10px; }
+  .native-sample { left: auto; right: 16px; top: 128px; bottom: auto; font-size: 10px; }
   .work-grid, .bottom-grid { grid-template-columns: 1fr; }
   .memo { padding: 26px 20px 34px; }
   .shortcuts { grid-template-columns: 1fr; }
